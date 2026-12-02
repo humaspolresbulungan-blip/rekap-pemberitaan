@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rekap Pemberitaan Polresta Bulungan</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--tx:#1a1d23;--mu:#667085;--bd:#e3e6eb;--ac:#1d4ed8;--ac2:#e8eefc;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1218;--card:#181c24;--tx:#e8ebf0;--mu:#9aa3b2;--bd:#2a303b;--ac:#7aa2ff;--ac2:#1d2a4a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,sans-serif}
+main{max-width:980px;margin:0 auto;padding:16px}h1{font-size:20px;margin:0}
+.mu{color:var(--mu);font-size:13px}.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;margin-top:12px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin-top:12px}
+.st{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px}.st b{display:block;font-size:22px}
+input{background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:8px;font:inherit}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
+button{background:var(--ac2);color:var(--ac);border:0;border-radius:8px;padding:8px 12px;font:inherit;cursor:pointer}
+button.on{outline:2px solid var(--ac)}.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:600px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--bd);vertical-align:top}th{font-size:12px;color:var(--mu)}
+.bd{display:inline-block;padding:1px 8px;border-radius:99px;background:var(--ac2);color:var(--ac);font-size:12px}a{color:var(--ac)}
+textarea{width:100%;min-height:160px;margin-top:8px;background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:8px}
+</style></head><body><main>
+<h1>Rekap Pemberitaan Polresta Bulungan</h1>
+<div class="mu" id="upd">Memuat…</div>
+<div class="stats" id="stats"></div>
+<div class="card"><div class="row" id="chips" style="margin-top:0"></div>
+<div class="row"><input id="q" placeholder="Cari isi postingan atau akun" style="flex:1;min-width:160px"><input id="mo" type="month">
+<button id="cp">Salin rekap</button><button id="csv">Unduh CSV</button></div>
+<textarea id="out" hidden readonly></textarea>
+<div class="tw" style="margin-top:8px"><table><thead><tr><th>Waktu</th><th>Platform</th><th>Akun</th><th>Isi</th><th>Link</th></tr></thead><tbody id="tb"></tbody></table></div>
+<div class="mu" id="empty"></div></div>
+<script>
+const NM={facebook:"Facebook",instagram:"Instagram",youtube:"YouTube",tiktok:"TikTok"},nm=s=>NM[s]||s;
+let D=[],f={p:"Semua",q:"",m:""};const $=s=>document.querySelector(s);
+const h=(t,a={},...c)=>{const e=document.createElement(t);for(const k in a){if(k==="class")e.className=a[k];else if(k.startsWith("on"))e.addEventListener(k.slice(2),a[k]);else e.setAttribute(k,a[k])}e.append(...c);return e};
+const tz="Asia/Makassar",fmt=d=>d?new Date(d).toLocaleString("id-ID",{timeZone:tz,dateStyle:"medium",timeStyle:"short"})+" WITA":"";
+const mon=d=>d?new Date(d).toLocaleDateString("sv-SE",{timeZone:tz}).slice(0,7):"";
+const pending=r=>r.schedulingType==="notification"&&r.notificationStatus!=="markedAsPublished";
+const link=r=>/^https:\/\//.test(r.url)&&!pending(r)?r.url:"";
+function view(){const q=f.q.toLowerCase();return D.filter(r=>(f.p==="Semua"||r.service===f.p)&&(!f.m||mon(r.sentAt)===f.m)&&(!q||(r.text+" "+r.channel).toLowerCase().includes(q)))}
+function render(){const v=view(),sv=[...new Set(D.map(r=>r.service))];
+const st=$("#stats");st.textContent="";[["Total",D.length],...sv.map(s=>[nm(s),D.filter(r=>r.service===s).length])].forEach(([n,c])=>st.append(h("div",{class:"st"},h("b",{},String(c)),h("span",{class:"mu"},n))));
+const ch=$("#chips");ch.textContent="";["Semua",...sv].forEach(p=>ch.append(h("button",{class:f.p===p?"on":"",onclick:()=>{f.p=p;render()}},p==="Semua"?p:nm(p))));
+const tb=$("#tb");tb.textContent="";v.forEach(r=>{const l=link(r);tb.append(h("tr",{},h("td",{},fmt(r.sentAt)),h("td",{},h("span",{class:"bd"},nm(r.service))),h("td",{},r.channel),h("td",{},r.text.slice(0,140)),
+h("td",{},l?h("a",{href:l,target:"_blank",rel:"noopener"},"Buka ↗"):h("span",{class:"mu"},pending(r)?"Belum terbit (pengingat)":"—"))))});
+$("#empty").textContent=v.length?"":(D.length?"Tidak ada hasil untuk filter ini.":"Belum ada data.")}
+$("#q").oninput=e=>{f.q=e.target.value;render()};$("#mo").onchange=e=>{f.m=e.target.value;render()};
+function recap(){const v=view().filter(r=>link(r));let t="REKAP PEMBERITAAN POLRESTA BULUNGAN\nTotal: "+v.length+" link\n";
+[...new Set(v.map(r=>r.service))].forEach(s=>{const l=v.filter(r=>r.service===s);t+="\n*"+nm(s)+" ("+l.length+")*\n";l.forEach((r,i)=>t+=(i+1)+". "+fmt(r.sentAt)+" - "+r.text.slice(0,80).replace(/\s+/g," ")+"\n"+r.url+"\n")});return t}
+$("#cp").onclick=async()=>{const t=recap(),o=$("#out");try{await navigator.clipboard.writeText(t);o.hidden=true}catch{o.value=t;o.hidden=false;o.select()}};
+$("#csv").onclick=()=>{const e=s=>'"'+String(s||"").replace(/"/g,'""').replace(/\s+/g," ")+'"';
+const t="\ufeffWaktu,Platform,Akun,Isi,Link\n"+view().map(r=>[fmt(r.sentAt),nm(r.service),r.channel,r.text,link(r)].map(e).join(",")).join("\n");
+const a=h("a",{href:URL.createObjectURL(new Blob([t],{type:"text/csv"})),download:"rekap-pemberitaan-polresta-bulungan.csv"});document.body.append(a);a.click();a.remove()};
+async function load(){try{const j=await (await fetch("data/posts.json?"+Date.now())).json();D=j.posts||[];$("#upd").textContent=j.updatedAt?"Diperbarui otomatis. Data terakhir: "+fmt(j.updatedAt):"Belum ada data.";render()}catch{$("#upd").textContent="Gagal memuat data."}}
+load();setInterval(load,300000);
+</script></main></body></html>
