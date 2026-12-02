@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T10:23:56.266Z",
+ "updatedAt": "2026-12-02T12:38:31.550Z",
  "posts": [
   {
    "id": "6b0fe32325c1cacf5135fe2a",
@@ -32,12 +32,672 @@
    "notificationStatus": null
   },
   {
+   "id": "6b0fdf4268a06d6ad32e24cc",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4043154651645395139",
+   "sentAt": "2026-12-02T08:53:34.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed11",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgcK5dPErxJ/",
+   "sentAt": "2026-12-02T08:53:16.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdf4268a06d6ad32e24de",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4043154380198479101",
+   "sentAt": "2026-12-02T08:53:01.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed25",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgcK2oKSbre/",
+   "sentAt": "2026-12-02T08:52:56.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdf4268a06d6ad32e24d0",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4043153630533581309",
+   "sentAt": "2026-12-02T08:51:31.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed27",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Setiap warga negara berhak mendapatkan pelayanan publik yang mudah, setara, dan tanpa diskriminasi. \nPolri berkomitmen untuk terus menghadirkan pelayanan yang inklusif dan mudah dijangkau, termasuk bagi penyandang disabilitas. Karena keterbatasan bukanlah penghalang untuk memperoleh hak, perlindungan, dan pelayanan terbaik.\n\nPolri Terus Berkomitmen Berikan #LayananRamahDisabilitas Wujud Peduli Melindungi Indonesia",
+   "url": "https://www.instagram.com/reel/DgcKeC4S-Ik/",
+   "sentAt": "2026-12-02T08:51:26.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdf4268a06d6ad32e24d2",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4043152419923184705",
+   "sentAt": "2026-12-02T08:49:07.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbecf7",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/reel/DgcKU42S0gC/",
+   "sentAt": "2026-12-02T08:49:01.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdf4268a06d6ad32e24dc",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4043152362545230512",
+   "sentAt": "2026-12-02T08:49:00.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbecdd",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgcKZL5SZsB/",
+   "sentAt": "2026-12-02T08:48:55.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdf4268a06d6ad32e24f2",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4043151794619714083",
+   "sentAt": "2026-12-02T08:47:52.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed0b",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgcKQ0VyHjO/",
+   "sentAt": "2026-12-02T08:47:47.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdf4268a06d6ad32e24d4",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4043151586145996144",
+   "sentAt": "2026-12-02T08:47:28.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed17",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgcKN0dyK3z/",
+   "sentAt": "2026-12-02T08:47:22.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdf4268a06d6ad32e24d8",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4043151433490110224",
+   "sentAt": "2026-12-02T08:47:10.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbecf9",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgcKLvhSNUC/",
+   "sentAt": "2026-12-02T08:47:05.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdf4268a06d6ad32e24da",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4043151195446529699",
+   "sentAt": "2026-12-02T08:46:42.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed29",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgcKITyS3ZW/",
+   "sentAt": "2026-12-02T08:46:37.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdf4268a06d6ad32e24e0",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4043150955708617555",
+   "sentAt": "2026-12-02T08:46:13.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbece1",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgcKEzzSQXy/",
+   "sentAt": "2026-12-02T08:46:08.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdf4268a06d6ad32e24f6",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4043150811567168486",
+   "sentAt": "2026-12-02T08:45:54.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed03",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgcKCZ4SAz7/",
+   "sentAt": "2026-12-02T08:45:49.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdf4268a06d6ad32e24ce",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4043150650782606987",
+   "sentAt": "2026-12-02T08:45:35.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdf4268a06d6ad32e24d6",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4043150612102673843",
+   "sentAt": "2026-12-02T08:45:31.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed21",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/reel/DgcJ6gfyd78/",
+   "sentAt": "2026-12-02T08:45:28.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbecd9",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgcJ_xTymkR/",
+   "sentAt": "2026-12-02T08:45:27.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdf4268a06d6ad32e24f4",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4043150479562720501",
+   "sentAt": "2026-12-02T08:45:16.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed13",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgcJ9ypSDWD/",
+   "sentAt": "2026-12-02T08:45:10.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdf4268a06d6ad32e24f8",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4043150403276752911",
+   "sentAt": "2026-12-02T08:45:07.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbecdb",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgcJ77qytBB/",
+   "sentAt": "2026-12-02T08:45:02.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdf4268a06d6ad32e24e2",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4043149989449831536",
+   "sentAt": "2026-12-02T08:44:17.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbecf5",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgcJ2pMSq_M/",
+   "sentAt": "2026-12-02T08:44:12.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed1d",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgZisPQyCG6/",
+   "sentAt": "2026-12-01T08:23:31.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed1b",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgZhH4SSPOg/",
+   "sentAt": "2026-12-01T08:09:48.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbecd1",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/reel/DgWRyGySu0r/",
+   "sentAt": "2026-11-30T01:58:59.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbeccd",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgUVRdHyP23/",
+   "sentAt": "2026-11-29T07:50:03.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbeceb",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgUVO2ESAWL/",
+   "sentAt": "2026-11-29T07:49:42.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbecd5",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgUVNDHyqni/",
+   "sentAt": "2026-11-29T07:49:27.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbeced",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgTbYWiyWGG/",
+   "sentAt": "2026-11-28T23:24:13.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed19",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgQ9JLaSHYU/",
+   "sentAt": "2026-11-28T00:21:32.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbecff",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgQ9H0sSHG3/",
+   "sentAt": "2026-11-28T00:21:19.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed05",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgQ4LcJyLuD/",
+   "sentAt": "2026-11-27T23:38:07.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed15",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Bapak Presiden RI Prabowo Subianto bersama Kapolri Jenderal Polisi Dr. (H.C.) Suyudi Ario Seto, S.I.K., S.H., M.Si., melaksanakan Press Release dan pemusnahan barang bukti Narkoba. Sebagai wujud komitmen nyata pemberantasan narkoba, sepanjang November 2025 hingga 25 November 2026, Polri telah mengungkap 56.203 kasus dengan 73.913 tersangka serta menyita 601,74 ton barang bukti senilai Rp61,69 triliun, yang setara dengan menyelamatkan 356,4 juta jiwa anak bangsa.\n\nPenegakan hukum ini kami jalankan secara profesional, proporsional, dan tanpa pandang bulu. Terima kasih atas apresiasi dan kepercayaan Bapak Presiden RI, Polri akan terus berdiri di garda terdepan untuk melindungi masyarakat serta memastikan tidak ada ruang yang aman bagi jaringan narkoba dan kejahatan lintas negara di bumi Indonesia.\n\nPolri Terus Berkomitmen Konsisten Tegakkan Hukum dan #JagaKeamananIndonesia",
+   "url": "https://www.instagram.com/reel/DgPOPsfSSfN/",
+   "sentAt": "2026-11-27T08:14:28.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed01",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Bapak Presiden Republik Indonesia Prabowo Subianto memberikan apresiasi tinggi kepada Kepala Kepolisian Negara Republik Indonesia (Kapolri) Jenderal Polisi Dr. (H.C.) Suyudi Ario Seto, S.I.K., S.H., M.Si., dalam peringatan Hari Guru Nasional 2026. Presiden menyoroti antusiasme dan sambutan meriah para hadirin saat nama Kapolri disebut, serta menilai bahwa meski belum genap dua bulan menjabat, Jenderal Polisi Dr. (H.C.) Suyudi Ario Seto telah menorehkan prestasi yang sangat luar biasa.\n\nDalam kesempatan tersebut, Presiden Prabowo juga menyampaikan pesan dukungan agar Kapolri terus menjaga integritas dan konsistensi dalam menjalankan tugas. Presiden menegaskan bahwa setiap langkah baik yang dilakukan serta komitmen untuk tetap berada di jalan yang benar akan selalu dilihat dan dirasakan oleh masyarakat. Polri Terus Berkomitmen Konsisten Tegakkan Hukum dan #JagaKeamananIndonesia",
+   "url": "https://www.instagram.com/reel/DgPOQ-kStHe/",
+   "sentAt": "2026-11-27T08:13:56.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbece5",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "\"Kami berkomitmen melindungi segenap warga serta menindak tegas jaringan narkoba dan kejahatan siber lintas negara secara profesional, proporsional, prosedural, serta etis.\"\n\nDisampaikan Kapolri Jenderal Polisi Dr. (H.C.) Suyudi Ario Seto, S.I.K., S.H., M.Si., pada Pemusnahan barang bukti Narkoba hasil penyitaan dan Pengungkapan Penipuan Daring Jaringan Internasional, 26 November 2026\n\nPolri Terus Berkomitmen Konsisten Tegakkan Hukum dan #JagaKeamananIndonesia",
+   "url": "https://www.instagram.com/p/DgPOJF7y-A4/",
+   "sentAt": "2026-11-27T08:11:32.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbece9",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "\"Siapa pun anggota Polri yang terlibat pasti akan kami tindak tegas tanpa pandang bulu. Kami tidak akan segan-segan memberhentikan dengan tidak hormat, walaupun seribu polisi sekalipun, demi menjaga marwah dan martabat Kepolisian Negara Republik Indonesia.\"\n\nDisampaikan Kapolri Jenderal Polisi Dr. (H.C.) Suyudi Ario Seto, S.I.K., S.H., M.Si., pada Pemusnahan barang bukti Narkoba hasil penyitaan dan Pengungkapan Penipuan Daring Jaringan Internasional, 26 November 2026\n\nPolri Terus Berkomitmen Konsisten Tegakkan Hukum dan #JagaKeamananIndonesia",
+   "url": "https://www.instagram.com/p/DgPOCsgyAC6/",
+   "sentAt": "2026-11-27T08:10:41.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbecd3",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "\"Negara hadir dan tidak pernah berkompromi terhadap kejahatan narkoba maupun kejahatan yang menyasar masyarakat Indonesia, di mana pun pelakunya berada.\"\n\nDisampaikan Kapolri Jenderal Polisi Dr. (H.C.) Suyudi Ario Seto, S.I.K., S.H., M.Si., pada Pemusnahan barang bukti Narkoba hasil penyitaan dan Pengungkapan Penipuan Daring Jaringan Internasional, 26 November 2026\n\nPolri Terus Berkomitmen Konsisten Tegakkan Hukum dan #JagaKeamananIndonesia",
+   "url": "https://www.instagram.com/p/DgPOAd8Sdaw/",
+   "sentAt": "2026-11-27T08:10:22.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed0d",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "\"Polri hadir bukan hanya untuk menindak kejahatan, tetapi juga untuk menyelamatkan masa depan dan melindungi kehidupan masyarakat.\"\n\nDisampaikan Kapolri Jenderal Polisi Dr. (H.C.) Suyudi Ario Seto, S.I.K., S.H., M.Si., pada Pemusnahan barang bukti Narkoba hasil penyitaan dan Pengungkapan Penipuan Daring Jaringan Internasional, 26 November 2026\n\nPolri Terus Berkomitmen Konsisten Tegakkan Hukum dan #JagaKeamananIndonesia",
+   "url": "https://www.instagram.com/p/DgPN8ZkyoaB/",
+   "sentAt": "2026-11-27T08:09:52.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbecfb",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "\"PENGGUNA NARKOBA HARUS DIPULIHKAN, DILATIH, DAN KEMBALI PRODUKTIF. ITULAH WAJAH POLISI BERSAMA MASYARAKАТ.\"\n\nDisampaikan Kapolri Jenderal Polisi Dr. (H.C.) Suyudi Ario Seto, S.I.K., S.H., M.Si., pada Pemusnahan barang bukti Narkoba hasil penyitaan dan Pengungkapan Penipuan Daring Jaringan Internasional, 26 November 2026\n\nPolri Terus Berkomitmen Konsisten Tegakkan Hukum dan #JagaKeamananIndonesia",
+   "url": "https://www.instagram.com/p/DgPN4LJS-f1/",
+   "sentAt": "2026-11-27T08:09:33.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbece7",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "\"PULIHKAN PENGGUNA, LUMPUHKAN BANDAR, WUJUDKAN KAMPUNG BERSINAR.\"\n\nDisampaikan pada Pemusnahan barang bukti Narkoba hasil penyitaan dan Pengungkapan Penipuan Daring Jaringan Internasional, 26 November 2026\n\nPolri Terus Berkomitmen Konsisten Tegakkan Hukum dan #JagaKeamananIndonesia",
+   "url": "https://www.instagram.com/p/DgPN1_WS4aP/",
+   "sentAt": "2026-11-27T08:08:56.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbecf1",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "\"Keamanan masyarakat adalah prioritas, keselamatan generasi bangsa adalah tanggung jawab, dan pengabdian kepada rakyat adalah komitmen Polri.\"\n\nDisampaikan Kapolri Jenderal Polisi Dr. (H.C.) Suyudi Ario Seto, S.I.K., S.H., M.Si., pada Pemusnahan barang bukti Narkoba hasil penyitaan dan Pengungkapan Penipuan Daring Jaringan Internasional, 26 November 2026\n\nPolri Terus Berkomitmen Konsisten Tegakkan Hukum dan #JagaKeamananIndonesia",
+   "url": "https://www.instagram.com/p/DgPNzfESz0J/",
+   "sentAt": "2026-11-27T08:08:35.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbeccf",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "\"NARKOBA ADALAH ANCAMAN TERBESAR BAGI GENERASI EMAS INDONESIA. MELINDUNGI MEREKA ADALAH TUGAS KITA BERSAMA.\"\n\nDisampaikan Kapolri Jenderal Polisi Dr. (H.C.) Suyudi Ario Seto, S.I.K., S.H., M.Si., pada Pemusnahan barang bukti Narkoba hasil penyitaan dan Pengungkapan Penipuan Daring Jaringan Internasional, 26 November 2026\n\nPolri Terus Berkomitmen Konsisten Tegakkan Hukum dan #JagaKeamananIndonesia",
+   "url": "https://www.instagram.com/p/DgPNvrtyJMJ/",
+   "sentAt": "2026-11-27T08:08:04.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed1f",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Tegas terhadap kejahatan, humanis kepada masyarakat, dan tanpa kompromi dalam menjaga integritas.\n\nDisampaikan Kapolri Jenderal Polisi Dr. (H.C.) Suyudi Ario Seto, S.I.K., S.H., M.Si., pada Pemusnahan barang bukti Narkoba hasil penyitaan dan Pengungkapan Penipuan Daring Jaringan Internasional, 26 November 2026\n\nPolri Terus Berkomitmen Konsisten Tegakkan Hukum dan #JagaKeamananIndonesia",
+   "url": "https://www.instagram.com/p/DgPNnK2yiSF/",
+   "sentAt": "2026-11-27T08:06:56.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b0fe24f6859933f38f593fa",
    "service": "youtube",
    "channel": "Polresta Bulungan Solid",
    "text": "",
    "url": "https://www.youtube.com/watch?v=nsJbedwPn-U",
    "sentAt": "2026-11-27T00:36:34.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed09",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgOZs8Kyoh0/",
+   "sentAt": "2026-11-27T00:33:19.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed07",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgOZkUXSLRg/",
+   "sentAt": "2026-11-27T00:32:08.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbecfd",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgOZi5ISEqH/",
+   "sentAt": "2026-11-27T00:31:57.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed0f",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Jaga perairannya, lindungi ekosistemnya, libatkan masyarakatnya. Blue Policing menjadi langkah Polri dalam memperkuat keamanan wilayah perairan melalui deteksi dini, pencegahan kejahatan, dan kolaborasi bersama masyarakat serta instansi terkait. Bersama wujudkan perairan Indonesia yang aman dan lestari.\n\nMari bersama #JagaKelestarianIndonesia sukseskan Program Blue Policing wujud Menjaga Keutuhan Ekosistem",
+   "url": "https://www.instagram.com/reel/DgMlj00S22N/",
+   "sentAt": "2026-11-26T07:39:36.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed5a",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Dukungan masyarakat menjadi kunci keberhasilan program Blue Policing yang akan diluncurkan Polri pada 26 November 2026. Program yang digagas Kapolri Jenderal Polisi Dr. (H.C.) Suyudi Ario Seto, S.H., S.I.K., M.Si., tersebut menjadi langkah Polri dalam memperkuat keamanan wilayah perairan sekaligus melindungi ekosistem laut dan meningkatkan kesejahteraan masyarakat pesisir. Melalui pendekatan kolaboratif, Polri mengajak masyarakat pesisir bersama-sama menjaga keamanan perairan, melestarikan ekosistem laut, serta mendukung kesejahteraan warga. Dengan semangat Polisi Bersama Masyarakat, Blue Policing diharapkan menjadi langkah nyata mewujudkan laut Indonesia yang aman, lestari, dan berkelanjutan.\n\nMari bersama #JagaKelestarianIndonesia sukseskan Program Blue Policing wujud Menjaga Keutuhan Ekosistem",
+   "url": "https://www.instagram.com/reel/DgMlgrjSk8l/",
+   "sentAt": "2026-11-26T07:38:58.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbecd7",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Menjaga kelestarian ekosistem bawah laut menjadi bagian dari kepedulian terhadap lingkungan maritim. Melalui program Blue Policing, personel Ditpolairud Polda Metro Jaya melaksanakan pemantauan kondisi ekosistem laut, khususnya terumbu karang, di wilayah perairan Pulau Lancang, Kepulauan Seribu Selatan. Kegiatan dilakukan melalui pengamatan kondisi fisik terumbu karang serta lingkungan perairan di sekitarnya untuk mengidentifikasi potensi kerusakan ekosistem laut. Pemantauan ini juga menjadi upaya meningkatkan kepedulian terhadap pentingnya menjaga keseimbangan dan kelestarian kehidupan bawah laut. Melalui kegiatan tersebut, Polri menunjukkan komitmennya dalam mendukung pelestarian lingkungan maritim. Diharapkan, pemantauan dan kepedulian terhadap kondisi terumbu karang dapat terus dilakukan demi menjaga ekosistem laut agar tetap lestari untuk generasi mendatang.\n\nMari bersama #JagaKelestarianIndonesia sukseskan Program Blue Policing wujud Menjaga Keutuhan Ekosistem",
+   "url": "https://www.instagram.com/reel/DgMlE3cSNQ7/",
+   "sentAt": "2026-11-26T07:34:43.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed5c",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Menjaga kelestarian laut membutuhkan kepedulian dan aksi nyata. Semangat tersebut diwujudkan Ditpolairud Polda Metro Jaya bersama Polwan Polda Metro Jaya, komunitas Smiling Coral Diving, Fisheries Diving Club IPB University, serta unsur terkait melalui aksi bersih-bersih sampah bawah laut di perairan Pulau Panggang, Kepulauan Seribu Utara, Rabu (18/11). Melalui kegiatan yang mendukung Program Kabaharkam Blue Policing ini, para penyelam turun langsung mengangkat sampah dari dasar laut demi menjaga kebersihan perairan, kelestarian terumbu karang, dan habitat biota laut. Kolaborasi ini menjadi wujud kepedulian bersama bahwa menjaga laut bukan hanya tentang melindungi kekayaan alam, tetapi juga merawat ekosistem dan masa depan masyarakat pesisir.\n\nMari bersama #JagaKelestarianIndonesia sukseskan Program Blue Policing wujud Menjaga Keutuhan Ekosistem",
+   "url": "https://www.instagram.com/reel/DgMlAGsyAvh/",
+   "sentAt": "2026-11-26T07:34:18.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbece3",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Ditpolairud Polda Metro Jaya memantau perawatan dan pertumbuhan kondisi ekosistem laut, khususnya terumbu karang, di wilayah perairan Pulau Lancang, Kepulauan Seribu Selatan. Kegiatan tersebut sebagai implementasi program Blue Policing. Upaya tersebut dilakukan dengan pengamanan kondisi fisik terumbu karang dan lingkungan perairan di sekitarnya guna mengidentifikasi potensi kerusakan ekosistem laut. \n\nSelain itu, kegiatan ini juga menjadi upaya Ditpolairud Polda Metro Jaya dalam upaya meningkatkan kepedulian terhadap pentingnya menjaga keseimbangan dan kelestarian ekosistem bawah laut. Hal ini menjadi wujud komitmen Polri dalam mendukung pelestarian lingkungan maritim serta menjaga kelestarian ekosistem laut secara berkelanjutan.\n\nMari bersama #JagaKelestarianIndonesia sukseskan Program Blue Policing wujud Menjaga Keutuhan Ekosistem",
+   "url": "https://www.instagram.com/p/DgMlBE7EmYG/",
+   "sentAt": "2026-11-26T07:33:39.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbecdf",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Laut yang teduh bukan hanya hanya tentang ombak yang tenang, melainkan juga tentang rasa aman yang dirasakan mereka yang menggantungkan hidup di atasnya. 🌊🤝\n\nMenyambut peluncuran program Blue Policing oleh Polri pada 27 November 2026—gagasan Kapolri Jenderal Polisi Suyudi Ario Seto dengan dukungan penuh dari masyarakat pesisir yang menjadi kekuatan utama. Pendekatan yang memadukan patroli dan penegakan hukum dengan pencegahan kerusakan lingkungan serta pemberdayaan masyarakat membuat warga kian percaya diri menjaga lautnya.\n\nHasilnya terasa nyata: ancaman perusakan ekosistem berkurang, biota laut tumbuh lestari, nelayan melaut lebih tenang, dan kesejahteraan pesisir ikut menguat.\n\nBersama Masyarakat, Menjaga Laut Nusantara: Laut Aman, Biota Lestari, Blue Economy Tumbuh. Mari bersama #JagaKelestarianIndonesia sukseskan Program Blue Policing wujud Menjaga Keutuhan Ekosistem",
+   "url": "https://www.instagram.com/reel/DgMknznS5IK/",
+   "sentAt": "2026-11-26T07:32:35.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed5e",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Rasa aman yang terasa dekat, Blue Policing disambut hangat oleh seluruh lapisan masyarakat!.\n\nAntusiasme dan dukungan penuh warga untuk program Blue Policing, menjadi bukti nyata bahwa keamanan tumbuh paling kuat ketika polisi bersama masyarakat saling merangkul dan menjaga.\n\nBukan sekadar hadir di jalan, tetapi benar-benar menyatu di tengah warga, mendengar cerita, berbagi sapa hangat, dan merawat ketertiban lingkungan bersama-sama.\n\nSambutan positif dari berbagai elemen masyarakat menunjukkan bahwa kedekatan polisi bersama masyarakat selalu menghadirkan rasa tenang, percaya, dan kebersamaan yang tulus. Ketika langkah seirama, setiap sudut lingkungan pun terasa lebih aman, nyaman, dan penuh harapan.\n\nTerima kasih atas sambutan hangat, kepercayaan, dan dukungan penuh seluruh masyarakat! \n\nSampai bertemu di Launching Program Blue Policing yang akan diresmikan secara langsung oleh Kapolri, Jenderal Polisi Suyudi Ario Seto, di Kampung Nelayan Merah Putih (KNMP), Tanjung Banun, Kelurahan Sembulang, Kecamatan Galang, Kota Batam, Kepulauan Riau, Tanggal 27 November 2026.\n\nMari bersama wujudkan laut aman, biota lestari, blue economy tumbuh!! 🙏🇮🇩✨\n\nMari bersama #JagaKelestarianIndonesia sukseskan Program Blue Policing wujud Menjaga Keutuhan Ekosistem",
+   "url": "https://www.instagram.com/reel/DgMkpCzy1_j/",
+   "sentAt": "2026-11-26T07:31:42.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbed23",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgL9_yISoS8/",
+   "sentAt": "2026-11-26T01:52:44.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbecef",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgL9-lWS8py/",
+   "sentAt": "2026-11-26T01:52:36.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdefd076050c56adbecf3",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DgJjM9gymuD/",
+   "sentAt": "2026-11-25T03:20:09.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
@@ -58,6 +718,36 @@
    "text": "",
    "url": "https://www.youtube.com/watch?v=1ZzhjvHh6so",
    "sentAt": "2026-11-20T01:03:22.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fe24f6859933f38f593d2",
+   "service": "youtube",
+   "channel": "Polresta Bulungan Solid",
+   "text": "",
+   "url": "https://www.youtube.com/watch?v=Fj6cLtOUWQg",
+   "sentAt": "2026-11-20T01:03:12.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fe24f6859933f38f593d4",
+   "service": "youtube",
+   "channel": "Polresta Bulungan Solid",
+   "text": "",
+   "url": "https://www.youtube.com/watch?v=sJdOG_yY62w",
+   "sentAt": "2026-11-13T00:26:01.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fe24f6859933f38f593d6",
+   "service": "youtube",
+   "channel": "Polresta Bulungan Solid",
+   "text": "",
+   "url": "https://www.youtube.com/watch?v=GLFOu8MrBCI",
+   "sentAt": "2026-11-13T00:25:37.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
@@ -498,6 +1188,256 @@
    "text": "",
    "url": "https://www.youtube.com/watch?v=28CCd2WkTk4",
    "sentAt": "2026-06-26T00:08:14.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1edfb",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7653062712175381780?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2026-06-19T11:12:03.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1edd2",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7641506384105770260?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2026-05-19T07:47:40.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1edca",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7602181134671236372?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2026-02-02T08:25:40.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1ede3",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7601447962002132244?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2026-01-31T09:00:31.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1edcc",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "OPERASI KESELAMATAN KAYAN 2026 ",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7601104295911574804?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2026-01-30T10:46:51.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1ede5",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "Panen Jagung Serentak di Antutan, Sinergi Polda Kaltara–Polresta Bulungan Perkuat Ketahanan Pangan TANJUNG SELOR, Polda Kaltara, Polresta Bulungan – Upaya memperkuat ketahanan pangan nasional terus digelorakan di Kalimantan Utara. Hal itu terlihat dalam kegiatan Panen Raya Jagung Serentak Kuartal IV Tahun 2025 yang digelar oleh Polda Kalimantan Utara bersama Polresta Bulungan di Desa Antutan, Kecamatan Tanjung Palas, Kabupaten Bulungan, pada Kamis (8/1/2026). Kegiatan panen raya ini menjadi simbol nyata sinergi antara Polri, pemerintah daerah, dan masyarakat dalam mendukung program strategis nasional di bidang pertanian, khususnya komoditas jagung sebagai salah satu penopang utama ketahanan pangan dan pakan nasional. Kapolda Kalimantan Utara Irjen Pol. Djati Wiyoto Abadhy, S.I.K. menegaskan bahwa keterlibatan Polri dalam sektor pertanian merupakan bentuk komitmen Polri untuk hadir dan memberi manfaat langsung bagi masyarakat. “Panen raya jagung serentak ini bukan sekadar kegiatan pertanian, tetapi wujud nyata kepedulian Polri terhadap kesejahteraan masyarakat dan ketahanan pangan nasional. Kami ingin memastikan bahwa Polri hadir, mendampingi, dan menjadi bagian dari solusi bagi petani,” ujar Irjen Pol. Djati Wiyoto Abadhy. Ia juga menyampaikan bahwa program pertanian yang digerakkan bersama ini diharapkan mampu meningkatkan produktivitas lahan, memperkuat ekonomi desa, serta menciptakan kemandirian pangan di Kalimantan Utara. “Melalui sinergi yang kuat antara Polri, pemerintah daerah, dan kelompok tani, kami optimistis Kalimantan Utara mampu menjadi salah satu daerah penyangga pangan yang berkelanjutan,” tambahnya. Sementara itu, Kapolresta Bulungan Kombes Pol Rofikoh Yunianto, S.I.K. menyampaikan bahwa panen raya jagung di Desa Antutan merupakan hasil dari kerja bersama yang konsisten antara Polresta Bulungan dengan masyarakat dan para petani setempat. “Kami di Polresta Bulungan tidak hanya hadir saat panen, tetapi juga terlibat sejak awal, mulai dari pengolahan lahan, penanaman, hingga pendampingan bersama petani. Ini adalah bentuk pengabdian Polri untuk masyarakat,” ungkap Kombes Pol Rofikoh Yunianto. Menurutnya, keterlibatan Polri dalam sektor pertanian juga menjadi bagian dari strategi menjaga stabilitas sosial dan ekonomi masyarakat, terutama di wilayah pedesaan. “Ketika petani sejahtera dan pangan tersedia, maka keamanan dan ketertiban masyarakat akan terjaga dengan baik. Inilah esensi Polri Presisi yang humanis dan dekat dengan rakyat,” jelasnya. Panen raya ini disambut antusias oleh masyarakat dan kelompok tani Desa Antutan. Mereka berharap program serupa dapat terus berlanjut dan dikembangkan, sehingga mampu meningkatkan hasil produksi, pendapatan petani, serta membuka peluang ekonomi baru di sektor pertanian. Kegiatan Panen Raya Jagung Serentak Kuartal IV Tahun 2025 ini sekaligus menegaskan bahwa kolaborasi lintas sektor menjadi kunci utama dalam mewujudkan ketahanan pangan yang kuat, berkelanjutan, dan berkeadilan bagi masyarakat Kalimantan Utara. (HmsPolresta)",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7592898642835688722?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2026-01-08T08:04:43.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1edfd",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "Sat binmas polresta bulungan melakukan patroli dialogis kepada masyarakat, Tanpa sengaja Personil Sat Binmas melihat Warga yang sedang mendorong motornya yg mogok.",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7584728322395999509?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2025-12-17T07:39:46.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1edf1",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "sekarang pembuatan SKCK dan SIM lebih mudah melalui aplikasi Super App Polri Ayo donwload sekarang di Play Store dan App Store #polrestabulungan #PolriPresisi #PolriResponAduan #polriuntukmasyarakat  repost @anibukananiani88 ",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7579084168341048594?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2025-12-02T02:37:31.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1edef",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7579083821077875976?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2025-12-02T02:36:08.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1edf7",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7546151549928574264?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2025-09-04T08:42:15.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1edce",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "Tetaplah Membantu, Tetaplah Humanis ditengah provokasi yang tengah terjadi#PolriPresisi #PolriHumanis #polriuntukmasyarakat ",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7546146570916367622?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2025-09-04T08:22:53.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1f035",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "Semarak HUT RI ke-80, Polresta Bulungan Gelar Gerakan Pangan Murah di Tanjung Palas Hilir",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7544306872531045637?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2025-08-30T09:23:54.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1edf9",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "Polantas Menyapa, Satlantas Polresta Bulungan Bersinergi dengan Driver Ojol dan Gelar Doa Bersama TANJUNG SELOR, Polda Kaltara, Polresta Bulungan – Satuan Lalu Lintas (Satlantas) Polresta Bulungan melaksanakan kegiatan “Polantas Menyapa” bersama para driver ojek online (Maxim, Gojek, Okejek) di Tanjung Selor, sekaligus menggelar doa bersama untuk almarhum Affan Kurniawan, salah satu driver ojol. Kegiatan ini berlangsung di Warung Soto Lamongan, Jalan Mangga I, Tanjung Selor, pada Sabtu (30/8/2025). Kasat Lantas Polresta Bulungan AKP Julius Heri Subroto menyampaikan bahwa kegiatan tersebut merupakan upaya untuk menjaga sinergitas antara Satlantas dan para driver ojol di wilayah hukum Polresta Bulungan. “Di sini, kami bersama para driver ojol se-Tanjung Selor bersepakat untuk tetap menjaga kondusifitas dan tidak melakukan aksi demo seperti yang terjadi di beberapa daerah lain di Indonesia,” ujar AKP Julius. Dalam pertemuan itu, sejumlah kesepahaman berhasil dicapai, di antaranya:  Para driver ojol se-Tanjung Selor sepakat tidak akan mengadakan aksi demo. Para driver ojol akan tetap menjaga situasi kondusif di wilayah hukum Polresta Bulungan. Satlantas dan driver ojol akan saling bersinergi dalam aturan berlalulintas. Kasat Lantas mengimbau seluruh driver ojol untuk tetap mematuhi peraturan dan rambu lalu lintas. Satlantas Polresta Bulungan bersama driver ojol melaksanakan doa bersama untuk almarhum Affan Kurniawan. “Selain mempererat silaturahmi, kegiatan ini juga menjadi wadah empati kami terhadap almarhum saudara Affan Kurniawan. Semoga almarhum mendapat tempat terbaik di sisi-Nya, dan semoga hubungan baik antara Polantas dan driver ojol di Tanjung Selor terus terjaga,” tambah AKP Julius. Acara berjalan dengan penuh keakraban dan khidmat. Para driver ojol menyambut baik kegiatan ini sebagai bentuk perhatian dari Polresta Bulungan kepada mereka. (HmsPolresta)",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7544303358413114680?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2025-08-30T09:10:16.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1edeb",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "Polresta Bulungan Musnahkan 3 Kg Sabu Jaringan Internasional, 1 Tersangka Masih DPO TANJUNG SELOR, Polda Kaltara, Polresta Bulungan – Satuan Reserse Narkoba (Satresnarkoba) Polresta Bulungan melaksanakan pemusnahan barang bukti narkotika jenis sabu seberat 3.003,03 gram atau sekitar 3 kilogram, Kamis (21/8/2025). Pemusnahan berlangsung di halaman Mako Polresta Bulungan, dipimpin langsung Kapolresta Bulungan Kombes Pol. Rofikoh Yunianto, S.I.K., didampingi Kasatresnarkoba AKP Moh Fajri Firmansyah, S.Tr.K., S.I.K., M.H., dan PS Kasi Humas Polresta Bulungan Iptu Magdalena Lawai, S.Sos. Turut hadir perwakilan dari Kejaksaan Negeri Bulungan, Pengadilan Negeri Bulungan, Dinas Kesehatan Kabupaten Bulungan, serta sejumlah instansi terkait lainnya. Dalam kegiatan ini, tersangka berinisial RA (33) yang berperan sebagai kurir dihadirkan untuk menyaksikan langsung proses pemusnahan. Kapolresta Bulungan menegaskan bahwa kasus ini termasuk dalam jaringan internasional. “Barang bukti yang dimusnahkan ini nilainya hampir Rp3 miliar. Tapi barang haram ini tidak bisa ditafsirkan hanya dari sisi ekonomi, karena ada nyawa yang bisa diselamatkan. Dari 3 kilogram sabu ini, setidaknya ada 4.000 jiwa yang bisa terselamatkan,” ujar Kombes Pol. Rofikoh Yunianto. Ia juga mengimbau masyarakat agar aktif melaporkan jika menemukan aktivitas mencurigakan terkait peredaran narkotika. “Kami berharap peran serta masyarakat untuk memberikan informasi sekecil apa pun. Bersama-sama kita harus perangi narkoba, demi generasi penerus yang sehat dan terbebas dari bahaya narkotika,” tegasnya. Sementara itu, Kasatresnarkoba AKP Moh Fajri Firmansyah menjelaskan kronologis kasus ini. “Awalnya, seorang berinisial P (saat ini DPO) menghubungi RA pada awal Juli lalu untuk memesan sabu. P kemudian menghubungi A, warga Malaysia, dan setelah terjadi kesepakatan, RA berangkat dari Tarakan menuju Tanjung Selor untuk mengambil sabu dari orang suruhan A,” terang AKP Fajri. Lebih lanjut ia menyebutkan, pada Jumat, 19 Juli 2025, RA bersama P hendak mengantarkan sabu tersebut kepada bos dari P. Namun, dalam perjalanan dan saat berhenti di Jalan Jambu, Tanjung Selor, RA berhasil diamankan aparat kepolisian, sementara P melarikan diri menggunakan sepeda motor. “RA kami tangkap bersama barang bukti sabu seberat 3 kilogram, sedangkan P berhasil kabur. Hingga kini P masih berstatus DPO,” tambahnya. Atas perbuatannya, RA dijerat dengan Pasal 114 ayat (2) subsider Pasal 112 ayat (2) Undang-Undang RI Nomor 35 Tahun 2009 tentang Narkotika, dengan ancaman pidana paling singkat 5 tahun, paling lama 20 tahun, atau hukuman mati. (HmsPolresta)",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7540907981538462981?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2025-08-21T05:34:35.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1ede9",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "Polresta Bulungan Musnahkan 3 Kg Sabu Jaringan Internasional, 1 Tersangka Masih DPO TANJUNG SELOR, Polda Kaltara, Polresta Bulungan – Satuan Reserse Narkoba (Satresnarkoba) Polresta Bulungan melaksanakan pemusnahan barang bukti narkotika jenis sabu seberat 3.003,03 gram atau sekitar 3 kilogram, Kamis (21/8/2025). Pemusnahan berlangsung di halaman Mako Polresta Bulungan, dipimpin langsung Kapolresta Bulungan Kombes Pol. Rofikoh Yunianto, S.I.K., didampingi Kasatresnarkoba AKP Moh Fajri Firmansyah, S.Tr.K., S.I.K., M.H., dan PS Kasi Humas Polresta Bulungan Iptu Magdalena Lawai, S.Sos. Turut hadir perwakilan dari Kejaksaan Negeri Bulungan, Pengadilan Negeri Bulungan, Dinas Kesehatan Kabupaten Bulungan, serta sejumlah instansi terkait lainnya. Dalam kegiatan ini, tersangka berinisial RA (33) yang berperan sebagai kurir dihadirkan untuk menyaksikan langsung proses pemusnahan. Kapolresta Bulungan menegaskan bahwa kasus ini termasuk dalam jaringan internasional. “Barang bukti yang dimusnahkan ini nilainya hampir Rp3 miliar. Tapi barang haram ini tidak bisa ditafsirkan hanya dari sisi ekonomi, karena ada nyawa yang bisa diselamatkan. Dari 3 kilogram sabu ini, setidaknya ada 4.000 jiwa yang bisa terselamatkan,” ujar Kombes Pol. Rofikoh Yunianto. Ia juga mengimbau masyarakat agar aktif melaporkan jika menemukan aktivitas mencurigakan terkait peredaran narkotika. “Kami berharap peran serta masyarakat untuk memberikan informasi sekecil apa pun. Bersama-sama kita harus perangi narkoba, demi generasi penerus yang sehat dan terbebas dari bahaya narkotika,” tegasnya. Sementara itu, Kasatresnarkoba AKP Moh Fajri Firmansyah menjelaskan kronologis kasus ini. “Awalnya, seorang berinisial P (saat ini DPO) menghubungi RA pada awal Juli lalu untuk memesan sabu. P kemudian menghubungi A, warga Malaysia, dan setelah terjadi kesepakatan, RA berangkat dari Tarakan menuju Tanjung Selor untuk mengambil sabu dari orang suruhan A,” terang AKP Fajri. Lebih lanjut ia menyebutkan, pada Jumat, 19 Juli 2025, RA bersama P hendak mengantarkan sabu tersebut kepada bos dari P. Namun, dalam perjalanan dan saat berhenti di Jalan Jambu, Tanjung Selor, RA berhasil diamankan aparat kepolisian, sementara P melarikan diri menggunakan sepeda motor. “RA kami tangkap bersama barang bukti sabu seberat 3 kilogram, sedangkan P berhasil kabur. Hingga kini P masih berstatus DPO,” tambahnya. Atas perbuatannya, RA dijerat dengan Pasal 114 ayat (2) subsider Pasal 112 ayat (2) Undang-Undang RI Nomor 35 Tahun 2009 tentang Narkotika, dengan ancaman pidana paling singkat 5 tahun, paling lama 20 tahun, atau hukuman mati. (HmsPolresta)",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7540907390808509701?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2025-08-21T05:32:16.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1ee0d",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "Kapolresta Bulungan beserta Staf dan Bhayangkari Mengucapkan Selamat Memasuki Purna Tugas Irjen pol Hary Sudwijanto, S.I.K., M.Si. Terima kasih Jenderal atas arahan dan bimbingan, Semoga diberi Kesehatan dan Kebahagiaan selalu",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7540906665646804230?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2025-08-21T05:29:27.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1edc8",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7538632462872694021?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2025-08-15T02:24:18.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1ee0f",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "Kapolda Kaltara dan Ketua Bhayangkari Salurkan Tali Asih kepada Siswa SD Negeri 016 Tanjung Palas Pesisir TANJUNG SELOR, Polda Kaltara, Polresta Bulungan – Kapolda Kalimantan Utara, Irjen Pol. Hary Sudwijanto, S.I.K., M.Si., bersama Ketua Bhayangkari Daerah Kalimantan Utara, Ny. Dion Hary Sudwijanto, kembali menyalurkan tali asih kepada 13 siswa-siswi SD Negeri 016 Tanjung Palas Pesisir, Desa Pejalin, Kecamatan Tanjung Palas, Kabupaten Bulungan, pada Kamis (14/8/2025). Dalam kegiatan sosial tersebut, turut hadir sejumlah Pejabat Utama (PJU) Polda Kaltara, Kapolresta Bulungan Kombes Pol Rofikoh Yunianto, S.I.K., serta PJU Polresta Bulungan. Adapun bantuan sosial yang diserahkan Kapolda Kaltara beserta jajaran meliputi, Perlengkapan sekolah berupa tas sebanyak 13 buah, Jam dinding sebanyak 3 buah dan Seragam sekolah berjumlah 13 pasang. Kapolda Kaltara, Irjen Pol. Hary Sudwijanto, S.I.K., M.Si., menyampaikan bahwa kegiatan tersebut merupakan wujud kepedulian Polri terhadap dunia pendidikan di wilayah pedalaman. “Kami berharap bantuan ini dapat memberikan semangat kepada adik-adik kita untuk terus belajar dengan giat. Walaupun sederhana, semoga bermanfaat dan memotivasi agar lebih rajin menimba ilmu,” ujar Kapolda. Sementara itu, Ketua Bhayangkari Daerah Kaltara, Ny. Dion Hary Sudwijanto, juga menambahkan bahwa perhatian kepada anak-anak sekolah merupakan bentuk dukungan nyata dari Bhayangkari. “Anak-anak adalah generasi penerus bangsa, sudah seharusnya kita memberikan perhatian khusus. Semoga bantuan ini meringankan beban orang tua dan menambah semangat belajar,” tuturnya. Setelah menyerahkan bantuan, rombongan Kapolda Kaltara bersama PJU Polda Kaltara dan Kapolresta Bulungan melanjutkan kunjungan kerja ke Polsek Tanjung Palas, Polresta Bulungan, untuk bersilaturahmi serta memberikan arahan kepada personel di jajaran wilayah hukum tersebut. (HmsPolresta)",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7538357970514578693?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2025-08-14T08:39:07.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1ede7",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "Sat Binmas Polresta Bulungan Gelar \"Pangan Murah\" di Tanjung Selor, Warga Antusias TANJUNG SELOR, Polda Kaltara, Polresta Bulungan – Kasat Binmas Polresta Bulungan IPTU Bernard Firman Siregar, S.H. bersama personel Sat Binmas Polresta Bulungan menggelar kegiatan \"Pangan Murah\" di Jalan Meranti, Tanjung Selor. Kegiatan ini bertujuan membantu masyarakat mendapatkan bahan pangan dengan harga terjangkau sekaligus mendukung ketahanan pangan daerah. IPTU Bernard Firman Siregar menegaskan bahwa agenda tersebut bukan hanya meringankan beban ekonomi warga, tetapi juga memperkuat hubungan lintas pihak. “Selain membantu secara ekonomi, kegiatan ini juga diharapkan memperkuat sinergi antara Polri, instansi terkait, dan warga dalam menjaga stabilitas keamanan serta ketahanan pangan,” ujarnya. Kegiatan ini disambut dengan antusias oleh warga. Sejumlah masyarakat terlihat memanfaatkan kesempatan tersebut untuk membeli bahan pangan berkualitas dengan harga lebih rendah dari pasaran. Dengan adanya \"Pangan Murah\", Polresta Bulungan berharap dapat terus menjalin kedekatan dengan warga serta memperkuat komitmen bersama dalam menjaga keamanan dan kesejahteraan masyarakat di Tanjung Selor. (HmsPolresta)",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7538250800028519685?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2025-08-14T01:43:14.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1f037",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "Sat Binmas Polresta Bulungan Gelar \"Pangan Murah\" di Tanjung Selor, Warga Antusias TANJUNG SELOR, Polda Kaltara, Polresta Bulungan – Kasat Binmas Polresta Bulungan IPTU Bernard Firman Siregar, S.H. bersama personel Sat Binmas Polresta Bulungan menggelar kegiatan \"Pangan Murah\" di Jalan Meranti, Tanjung Selor. Kegiatan ini bertujuan membantu masyarakat mendapatkan bahan pangan dengan harga terjangkau sekaligus mendukung ketahanan pangan daerah. IPTU Bernard Firman Siregar menegaskan bahwa agenda tersebut bukan hanya meringankan beban ekonomi warga, tetapi juga memperkuat hubungan lintas pihak. “Selain membantu secara ekonomi, kegiatan ini juga diharapkan memperkuat sinergi antara Polri, instansi terkait, dan warga dalam menjaga stabilitas keamanan serta ketahanan pangan,” ujarnya. Kegiatan ini disambut dengan antusias oleh warga. Sejumlah masyarakat terlihat memanfaatkan kesempatan tersebut untuk membeli bahan pangan berkualitas dengan harga lebih rendah dari pasaran. Dengan adanya \"Pangan Murah\", Polresta Bulungan berharap dapat terus menjalin kedekatan dengan warga serta memperkuat komitmen bersama dalam menjaga keamanan dan kesejahteraan masyarakat di Tanjung Selor. (HmsPolresta)",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7537952345246665989?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2025-08-13T06:25:00.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1edf3",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "Sat Polairud Polresta Bulungan Imbau Warga Waspada Kemunculan Buaya di Sungai Kayan TANJUNG SELOR, Polda Kaltara, Polresta Bulungan – Menyusul viralnya informasi di media sosial terkait kemunculan buaya di wilayah Sungai Kayan, Tanjung Selor, dalam beberapa hari terakhir, Satuan Polisi Air dan Udara (Sat Polairud) Polresta Bulungan mengeluarkan imbauan kewaspadaan kepada seluruh masyarakat Kabupaten Bulungan. Kapolresta Bulungan Kombes Pol Rofikoh Yunianto, S.I.K. melalui PS Kasi Humas Polresta Bulungan Iptu Magdalena Lawai, S.Sos. menyampaikan bahwa warga diminta untuk meningkatkan kewaspadaan saat beraktivitas di area sungai, terutama di lokasi-lokasi yang kerap menjadi tempat kemunculan buaya. “Kami mengimbau masyarakat, khususnya yang beraktivitas di Sungai Kayan atau pinggir sungai, agar selalu waspada. Buaya adalah hewan agresif dan berbahaya, sehingga langkah pencegahan sangat penting,” ujarnya. Imbauan tersebut secara khusus disampaikan kepada warga di sekitar Pelabuhan Penyeberangan Kayan 4 dan Pelabuhan Tanjung Palas, mengingat area tersebut termasuk rawan. Sat Polairud Polresta Bulungan juga mengingatkan agar masyarakat menghindari aktivitas mandi, mencuci, atau memancing terlalu dekat dengan tepian sungai, serta melaporkan segera kepada pihak berwenang jika melihat keberadaan buaya. Dengan adanya imbauan ini, diharapkan warga dapat lebih berhati-hati dan terhindar dari potensi serangan satwa liar berbahaya di wilayah perairan Sungai Kayan. (HmsPolresta)",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7537950801759603974?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2025-08-13T06:19:04.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1eded",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "Bertajuk \"“Gerakan Polantas Menyapa” Sat Lantas Polresta Bulungan Bagikan Bendera Merah Putih Jelang HUT RI ke-80 TANJUNG SELOR, Polda Kaltara, Polresta Bulungan – Menyambut peringatan Hari Ulang Tahun (HUT) Kemerdekaan Republik Indonesia yang ke-80, Satuan Lalu Lintas (Satlantas) Polresta Bulungan menggelar kegiatan bertajuk “Gerakan Polantas Menyapa” pada Kamis, 7 Agustus 2025, di wilayah hukum (Wilkum) Polresta Bulungan. Kegiatan ini diwujudkan dalam bentuk pembagian Bendera Merah Putih kepada para pengendara kendaraan bermotor di sejumlah titik jalan strategis. Salah satu lokasi utama kegiatan berlangsung di Jalan Meranti, Tanjung Selor. Kapolresta Bulungan, Kombes Pol Rofikoh Yunianto, S.I.K, melalui PS Kasi Humas Polresta Bulungan, Iptu Magdalena Lawai, S.Sos, menyampaikan bahwa kegiatan ini merupakan bentuk nyata dari kecintaan terhadap tanah air sekaligus edukasi kepada masyarakat untuk ikut serta memeriahkan peringatan Hari Kemerdekaan dengan cara sederhana namun bermakna. \"Puluhan kendaraan yang melintas telah kami pasangi Bendera Merah Putih secara gratis. Ini adalah simbol semangat kebangsaan dan pengingat akan perjuangan para pahlawan,\" ujar Iptu Magdalena. Ia juga menambahkan, kegiatan ini tidak hanya sekadar membagikan bendera, namun juga menjadi momentum jajaran Satlantas untuk menyapa dan mengedukasi masyarakat tentang pentingnya tertib berlalu lintas. \"Kami ingin kehadiran polisi lalu lintas tidak hanya dalam konteks penegakan hukum, tetapi juga hadir sebagai sahabat masyarakat,\" tambahnya. Satlantas Polresta Bulungan mengajak seluruh lapisan masyarakat untuk turut serta mengibarkan Bendera Merah Putih di rumah, tempat usaha, hingga kendaraan masing-masing selama bulan Agustus 2025, sebagai wujud nyata cinta tanah air dan penghormatan terhadap jasa para pahlawan bangsa. (HmsPolresta)",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7537615164825292088?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2025-08-12T08:36:44.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1edf5",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "Kapolda Kaltara dan Bhayangkari Salurkan Bansos untuk Siswa di Tanjung Buka TANJUNG SELOR, Polda Kaltara, Polresta Bulungan – Dalam rangka kegiatan Bhayangkari Peduli, Kapolda Kalimantan Utara Irjen Pol. Hary Sudwijanto, S.I.K., M.Si. bersama Ketua Bhayangkari Daerah Kaltara Ny. Dion Hary Sudwijanto, melaksanakan pembagian bantuan sosial (bansos) kepada para siswa di SDN 014 Filial Tanjung Palas Tengah SP 6B, Desa Tanjung Buka, Kecamatan Tanjung Palas Tengah, Kabupaten Bulungan, Kamis (7/8/2025). Kegiatan tersebut turut didampingi langsung oleh Kapolresta Bulungan Kombes Pol Rofikoh Yunianto, S.I.K., yang menyampaikan bahwa kegiatan bansos ini merupakan bentuk kepedulian Polri dan Bhayangkari terhadap pendidikan serta kebutuhan dasar anak-anak di wilayah terpencil. \"Kami sangat mengapresiasi kunjungan Bapak Kapolda dan Ibu Ketua Bhayangkari ke wilayah kami. Bantuan ini tidak hanya memberikan semangat bagi siswa, tetapi juga menunjukkan bahwa kepolisian hadir untuk masyarakat dalam berbagai aspek kehidupan,\" ujar Kombes Rofikoh Yunianto. Turut hadir mendampingi kegiatan tersebut, antara lain Dirlantas Polda Kaltara Kombes Pol Mohamad Syahran, S.I.K., M.H., Dirreskrimum Kombes Pol Yudhistira Midyahwan, S.I.K., S.H., M.Si., Koorspripim Polda Kaltara Kompol Ali Suhadak, Kapolsek Tanjung Palas Iptu Prasetiyo Subekti, S.H., M.H., Ketua RW setempat Bapak Suwito, serta anggota Bhayangkari dari Polda Kaltara dan Polresta Bulungan. Acara dimulai dengan sambutan dari Kapolda Kaltara, Irjen Pol. Hary Sudwijanto, yang menegaskan pentingnya kepedulian sosial terhadap anak-anak di wilayah pelosok. \"Anak-anak adalah masa depan bangsa. Mereka berhak mendapatkan pendidikan dan perhatian yang layak, apapun kondisi sosial dan geografis mereka. Hari ini, kami hadir bukan hanya sebagai aparat penegak hukum, tetapi juga sebagai bagian dari keluarga besar masyarakat Kalimantan Utara,\" tutur Kapolda Kaltara. Dalam kegiatan tersebut, diberikan bantuan sosial berupa 41 paket perlengkapan sekolah, serta 30 buah tumbler air minum kepada para siswa yang hadir. Para siswa tampak antusias dan senang menerima bantuan, yang diharapkan dapat mendukung kegiatan belajar mereka sehari-hari. Ketua Bhayangkari Daerah Kaltara, Ny. Dion Hary Sudwijanto, juga menyampaikan harapannya agar bantuan ini dapat memberikan semangat dan motivasi bagi anak-anak untuk terus bersekolah. \"Semoga adik-adik terus semangat belajar, rajin membaca, dan menjadi anak-anak yang berguna bagi keluarga dan negara. Jangan pernah menyerah meskipun kalian tinggal jauh dari kota,\" ucapnya saat menyerahkan secara simbolis bantuan kepada siswa. Kegiatan ini ditutup dengan sesi foto bersama dan peninjauan langsung kondisi sekolah oleh jajaran Polda dan Bhayangkari. Warga setempat menyambut hangat kunjungan tersebut dan menyampaikan rasa terima kasih atas perhatian dan bantuan yang diberikan. (HmsPolresta)",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7535808068513303813?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2025-08-07T11:44:07.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1ede1",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "Sat Reskrim Polresta Bulungan Gagalkan Penyelundupan 55 Ball Press Berisi Pakaian Bekas TANJUNG SELOR, Polda Kaltara, Polresta Bulungan – Satuan Reserse Kriminal (Sat Reskrim) Polresta Bulungan berhasil menggagalkan tindak pidana penyelundupan ball press berisi pakaian bekas yang rencananya akan dikirim ke Balikpapan. Hal tersebut disampaikan dalam konferensi pers yang digelar di Mako Polresta Bulungan pada Kamis, 31 Juli 2025. Dalam rilisnya, Kapolresta Bulungan Kombes Pol Rofikoh Yunianto, S.I.K yang diwakili oleh Kasat Reskrim Polresta Bulungan, Kompol Irwan, S.I.K., M.H., menyampaikan bahwa pihaknya mengamankan satu unit truk bermuatan 55 ball press di Jalan Poros Bulungan–Berau, KM 12, Tanjung Selor, pada Rabu, 30 Juli 2025 sekitar pukul 03.00 Wita. \"Iya benar, sebanyak 55 ball berisi pakaian bekas berhasil kami amankan. Saat ini dua orang yakni sopir berinisial A dan seorang perempuan yang merupakan rekannya, juga berinisial A, sedang diperiksa sebagai saksi,\" jelas Kompol Irwan dalam keterangan resminya. Turut hadir dalam rilis tersebut, PS Kasi Humas Polresta Bulungan Iptu Magdalena Lawai, serta Kasi Propam Polresta Bulungan Iptu Jumono Raharjo. Disebutkan pula, aksi ini bukan yang pertama kali dilakukan oleh pelaku. \"Dari hasil pemeriksaan awal, kegiatan ini sudah yang ketiga kalinya. Saat ini kami masih mendalami siapa pemilik dan penerima dari barang-barang tersebut yang rencananya akan diteruskan ke Balikpapan,\" lanjutnya. Pihak kepolisian menegaskan bahwa penyelundupan ball press melanggar Pasal 112 Ayat (2) Undang-Undang Nomor 7 Tahun 2014 tentang Perdagangan, dengan ancaman hukuman maksimal 5 tahun penjara bagi importir yang terlibat. \"Proses penyelidikan masih terus dilakukan untuk mengungkap jaringan lebih luas yang terlibat dalam aktivitas ilegal ini,\" tutup Kompol Irwan. Dengan pengungkapan ini, Polresta Bulungan menegaskan komitmennya dalam memberantas tindak pidana perdagangan ilegal di wilayah hukum Kalimantan Utara. (HmsPolresta)",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7533160940951440645?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2025-07-31T08:31:56.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b0fdfa889ee7b6c7dc1edd0",
+   "service": "tiktok",
+   "channel": "polresta_bulungan",
+   "text": "Polresta Bulungan dan Dinas Kehutanan Cek Lahan Jagung di Perhutanan Sosial Sajau Metun TANJUNG SELOR, Polda Kaltara, Polresta Bulungan – Dalam rangka mendukung ketahanan pangan nasional, Kabag SDM Polresta Bulungan AKP Ma’at bersama pihak Dinas Kehutanan Provinsi Kalimantan Utara, UPTD Kabupaten Bulungan, serta staf Bagian SDM Polresta Bulungan melakukan pengecekan langsung ke lahan jagung milik Kelompok Tani di bawah skema Perhutanan Sosial Kabupaten Bulungan, pada Senin (28/7/2025). Pengecekan tersebut dilakukan di lahan pertanian milik Kelompok Tani Kaltara Bersatu yang diketuai oleh Bapak Kiring, berlokasi di Kilo 57, Desa Sajau Metun, Kecamatan Tanjung Palas Timur, Kabupaten Bulungan. AKP Ma’at menjelaskan, lahan yang dikelola seluas kurang lebih 10 hektare. Dari total tersebut, sekitar 5 hektare sudah ditanami jagung secara bertahap sejak Juni hingga Juli 2025. Ia juga menambahkan, bibit yang digunakan adalah jagung hibrida merk Nusantara. Sementara 5 hektare sisanya masih dalam proses pembersihan dan persiapan untuk penanaman selanjutnya. Estimasi panen diperkirakan akan berlangsung pada bulan September hingga Oktober 2025, jika kondisi cuaca mendukung. Sementara itu, pihak Dinas Kehutanan Kaltara menyambut baik kerja sama yang terjalin antara aparat kepolisian, pemerintah daerah, dan kelompok tani lokal. Mereka menilai kolaborasi lintas sektor ini sebagai langkah konkret dalam menyukseskan Program Asta Cita yang menjadi prioritas Presiden dan Wakil Presiden RI. “Program ini juga mencerminkan sinergi nyata antara institusi negara dan masyarakat dalam menjaga ketahanan pangan dan pelestarian kawasan hutan berbasis kesejahteraan,” ujar salah satu perwakilan Dinas Kehutanan. Langkah ini menjadi bukti nyata bahwa pendekatan pemberdayaan masyarakat berbasis perhutanan sosial mampu mendorong produktivitas lahan dan mendukung kemandirian pangan di daerah. (HmsPolresta)",
+   "url": "https://www.tiktok.com/@polresta_bulungan/video/7532406136012623109?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2025-07-29T07:42:59.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   }
