@@ -1,6 +1,26 @@
 {
- "updatedAt": "2026-12-06T08:09:01.328Z",
+ "updatedAt": "2026-12-07T08:41:22.202Z",
  "posts": [
+  {
+   "id": "6b16689b78ee770b37a5961c",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/Dgo7MR1S3u0/",
+   "sentAt": "2026-12-07T07:46:13.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b16689b78ee770b37a5961f",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/Dgo7JKvErbH/",
+   "sentAt": "2026-12-07T07:45:44.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
   {
    "id": "6b151308811a5e07ebb2de68",
    "service": "instagram",
