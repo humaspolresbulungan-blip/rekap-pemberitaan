@@ -1,6 +1,46 @@
 {
- "updatedAt": "2026-12-07T11:03:54.848Z",
+ "updatedAt": "2026-12-08T07:54:46.111Z",
  "posts": [
+  {
+   "id": "6b17ab7a75bd1a061b14248d",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4047428541766757999",
+   "sentAt": "2026-12-08T06:25:00.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b17ab7a75bd1a061b142489",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4047402280910739760",
+   "sentAt": "2026-12-08T05:32:49.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b17ab7a75bd1a061b14248b",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4047397176358901110",
+   "sentAt": "2026-12-08T05:22:41.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b17ab7a75bd1a061b142486",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4047395534515305847",
+   "sentAt": "2026-12-08T05:19:25.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
   {
    "id": "6b168e7d116984d272b1e618",
    "service": "instagram",
