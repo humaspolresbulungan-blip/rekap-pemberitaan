@@ -1,6 +1,26 @@
 {
- "updatedAt": "2026-12-15T09:17:37.928Z",
+ "updatedAt": "2026-12-15T12:39:42.537Z",
  "posts": [
+  {
+   "id": "6b2126a5865b74b9d61bcde5",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4052562781575650554",
+   "sentAt": "2026-12-15T08:25:48.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2126a5865b74b9d61bcdec",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4052540610375613856",
+   "sentAt": "2026-12-15T07:41:46.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
   {
    "id": "6b20f4ebf606b54d92a5b2b9",
    "service": "instagram",
@@ -8,6 +28,16 @@
    "text": "",
    "url": "https://www.instagram.com/p/Dg9hCRsypBG/",
    "sentAt": "2026-12-15T07:41:42.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2126a5865b74b9d61bcded",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4052540518193347023",
+   "sentAt": "2026-12-15T07:41:35.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
@@ -22,12 +52,32 @@
    "notificationStatus": null
   },
   {
+   "id": "6b2126a5865b74b9d61bcde7",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4052540059940541955",
+   "sentAt": "2026-12-15T07:40:40.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b20f4ebf606b54d92a5b2c9",
    "service": "instagram",
    "channel": "polrestabulungan",
    "text": "",
    "url": "https://www.instagram.com/p/Dg9g6IdSX7s/",
    "sentAt": "2026-12-15T07:40:36.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2126a5865b74b9d61bcde8",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4052522687124804007",
+   "sentAt": "2026-12-15T07:06:09.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
@@ -42,6 +92,16 @@
    "notificationStatus": null
   },
   {
+   "id": "6b2126a5865b74b9d61bcdef",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4052522507617132542",
+   "sentAt": "2026-12-15T07:05:48.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b20f4ebf606b54d92a5b2c5",
    "service": "instagram",
    "channel": "polrestabulungan",
@@ -52,12 +112,42 @@
    "notificationStatus": null
   },
   {
+   "id": "6b2126a5865b74b9d61bcde6",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4052522312053494809",
+   "sentAt": "2026-12-15T07:05:25.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b20f4ebf606b54d92a5b2cb",
    "service": "instagram",
    "channel": "polrestabulungan",
    "text": "",
    "url": "https://www.instagram.com/p/Dg9c4HQyHTN/",
    "sentAt": "2026-12-15T07:05:21.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2126a5865b74b9d61bcdea",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4052522175243688128",
+   "sentAt": "2026-12-15T07:05:07.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2126a5865b74b9d61bcde9",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4052522167425337674",
+   "sentAt": "2026-12-15T07:05:06.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
@@ -82,12 +172,32 @@
    "notificationStatus": null
   },
   {
+   "id": "6b2126a5865b74b9d61bcdeb",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4052522110299078973",
+   "sentAt": "2026-12-15T07:05:00.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b20f4ebf606b54d92a5b2d0",
    "service": "instagram",
    "channel": "polrestabulungan",
    "text": "Kapolri Jenderal Polisi Dr. (H.C.) Suyudi Ario Seto, S.I.K., S.H., M.Si. menegaskan bahwa bandar narkoba bukanlah pahlawan bagi masyarakat. Uang yang dibagikan kepada warga berasal dari bisnis narkoba yang merusak kesehatan, masa depan, dan kehidupan keluarga. Menurutnya, pahlawan sesungguhnya adalah mereka yang membangun kehidupan masyarakat, bukan pihak yang memperoleh keuntungan dari kehancuran orang lain.\n\nKapolri juga menegaskan tidak akan melindungi anggota Polri yang terlibat dalam jaringan narkoba. Setiap personel yang terbukti terlibat akan ditindak tegas hingga pemberhentian, sementara anggota yang berprestasi dalam pengungkapan kasus akan diberikan penghargaan. Penerapan reward and punishment ini menjadi komitmen Polri untuk menjaga marwah institusi, menegakkan integritas, dan mempertahankan kepercayaan masyarakat. Komitmen Polri Bersama #IndonesiaLawanNarkoba Merawat Generasi Penerus Bangsa",
    "url": "https://www.instagram.com/reel/Dg9czblyGcw/",
    "sentAt": "2026-12-15T07:04:57.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2126a5865b74b9d61bcdee",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4052521680500363790",
+   "sentAt": "2026-12-15T07:04:09.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
