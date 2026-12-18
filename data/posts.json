@@ -1,6 +1,66 @@
 {
- "updatedAt": "2026-12-17T21:46:27.376Z",
+ "updatedAt": "2026-12-18T02:23:53.115Z",
  "posts": [
+  {
+   "id": "6b2492cbfe9c7f5c74c5936d",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4054486555166482261",
+   "sentAt": "2026-12-18T00:08:00.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2492cbfe9c7f5c74c5936c",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4054486407493397548",
+   "sentAt": "2026-12-18T00:07:43.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2492cbfe9c7f5c74c5936f",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4054486303843714140",
+   "sentAt": "2026-12-18T00:07:30.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2492cbfe9c7f5c74c5936e",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4054486251163173830",
+   "sentAt": "2026-12-18T00:07:24.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2492cbfe9c7f5c74c59370",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4054486136079823277",
+   "sentAt": "2026-12-18T00:07:10.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2492cbfe9c7f5c74c59371",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4054485818772375503",
+   "sentAt": "2026-12-18T00:06:32.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
   {
    "id": "6b244ff70c2ac721b4da4615",
    "service": "instagram",
