@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T02:23:53.115Z",
+ "updatedAt": "2026-12-18T08:11:20.413Z",
  "posts": [
   {
    "id": "6b2492cbfe9c7f5c74c5936d",
@@ -12,12 +12,32 @@
    "notificationStatus": null
   },
   {
+   "id": "6b24e98941b56e303881c031",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhEbeCzy20o/",
+   "sentAt": "2026-12-18T00:07:54.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b2492cbfe9c7f5c74c5936c",
    "service": "instagram",
    "channel": "polrestabulungan",
    "text": "",
    "url": "https://www.instagram.com/stories/polrestabulungan/4054486407493397548",
    "sentAt": "2026-12-18T00:07:43.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b24e98941b56e303881c033",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhEbchOSfGy/",
+   "sentAt": "2026-12-18T00:07:33.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
@@ -42,12 +62,42 @@
    "notificationStatus": null
   },
   {
+   "id": "6b24e98941b56e303881c035",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhEba0KSuTJ/",
+   "sentAt": "2026-12-18T00:07:19.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b24e98941b56e303881c037",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhEbY4qyrFQ/",
+   "sentAt": "2026-12-18T00:07:13.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b2492cbfe9c7f5c74c59370",
    "service": "instagram",
    "channel": "polrestabulungan",
    "text": "",
    "url": "https://www.instagram.com/stories/polrestabulungan/4054486136079823277",
    "sentAt": "2026-12-18T00:07:10.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b24e98941b56e303881c032",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhEbXPYyDgt/",
+   "sentAt": "2026-12-18T00:07:05.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
@@ -62,12 +112,32 @@
    "notificationStatus": null
   },
   {
+   "id": "6b24e98941b56e303881c036",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhEbT3Eyc-1/",
+   "sentAt": "2026-12-18T00:06:25.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b244ff70c2ac721b4da4615",
    "service": "instagram",
    "channel": "polrestabulungan",
    "text": "",
    "url": "https://www.instagram.com/stories/polrestabulungan/4054306728274747132",
    "sentAt": "2026-12-17T18:10:42.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b24e98941b56e303881c038",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhDyk6yEhvG/",
+   "sentAt": "2026-12-17T18:10:22.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
@@ -82,12 +152,32 @@
    "notificationStatus": null
   },
   {
+   "id": "6b24e98941b56e303881c039",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhDyf8GStW8/",
+   "sentAt": "2026-12-17T18:09:44.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b244ff70c2ac721b4da4617",
    "service": "instagram",
    "channel": "polrestabulungan",
    "text": "",
    "url": "https://www.instagram.com/stories/polrestabulungan/4054306118557146997",
    "sentAt": "2026-12-17T18:09:29.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b24e98941b56e303881c034",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhDydSpS2wg/",
+   "sentAt": "2026-12-17T18:09:23.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
