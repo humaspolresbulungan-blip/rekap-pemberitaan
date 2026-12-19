@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T02:36:59.321Z",
+ "updatedAt": "2026-12-19T08:19:22.904Z",
  "posts": [
   {
    "id": "6b25e87b61656db1b3c1f3ea",
@@ -8,6 +8,16 @@
    "text": "",
    "url": "https://www.instagram.com/stories/polrestabulungan/4055234007100181697",
    "sentAt": "2026-12-19T00:53:04.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b263b137ac9723f3024ee4f",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhHFcUoypni/",
+   "sentAt": "2026-12-19T00:53:00.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
@@ -22,6 +32,16 @@
    "notificationStatus": null
   },
   {
+   "id": "6b263b137ac9723f3024ee51",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhFbToZyR3U/",
+   "sentAt": "2026-12-18T09:25:34.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b2515cd0e8555ec8c96a769",
    "service": "instagram",
    "channel": "polrestabulungan",
@@ -32,12 +52,32 @@
    "notificationStatus": null
   },
   {
+   "id": "6b263b137ac9723f3024ee50",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Jumat Keliling di Masjid Darussalam, Kapolresta Bulungan Buka Ruang Dialog: Keamanan Dibangun Bersama Masyarakat\n\nTANJUNG SELOR – Keamanan bukan sekadar tugas aparat, melainkan fondasi kehidupan yang tumbuh dari kesadaran dan kolaborasi seluruh elemen masyarakat. Semangat inilah yang dibawa Kapolresta Bulungan Kombes Pol. Ruli Andi Yunianto, S.I.K., saat mengikuti kegiatan Jumat Keliling di Masjid Darussalam, Jalan Gelatik, Tanjung Selor, Jumat (18/12/2026).\nDidampingi Ps. Kasat Binmas Polresta Bulungan IPTU Yudi Haryanta, Kapolresta memanfaatkan momentum tersebut untuk memperkenalkan diri sekaligus membangun komunikasi langsung dengan para jamaah.\nDalam kesempatan itu, Kapolresta menyampaikan gambaran tugas kepolisian, khususnya di wilayah Kalimantan Utara. Ia juga mengajak masyarakat untuk mengambil bagian dalam menjaga keamanan dan ketertiban masyarakat (kamtibmas), serta tidak ragu menyampaikan informasi, kritik, maupun saran terhadap pelaksanaan tugas kepolisian.\nPertemuan tersebut tidak berhenti pada penyampaian imbauan. Dialog terbuka bersama jamaah justru menjadi ruang untuk menyerap berbagai persoalan yang dirasakan masyarakat.\nSejumlah isu strategis mengemuka, mulai dari kekhawatiran terhadap penyalahgunaan narkoba yang diduga melibatkan oknum aparat, kenakalan remaja, hingga pelanggaran lalu lintas oleh pelajar di bawah umur.\nPersoalan lain yang turut disampaikan ialah keresahan terkait penjualan bahan bakar minyak (BBM) solar secara eceran, termasuk harapan masyarakat agar pengawasan terhadap distribusi BBM bersubsidi semakin diperhatikan.\nImam Masjid Darussalam, Sudirman, turut menyampaikan masukan agar kepolisian lebih intensif memberikan sosialisasi dan edukasi kepada generasi muda. Menurutnya, pembinaan perlu diperkuat agar kaum muda memiliki pemahaman serta aktivitas positif yang dapat menjauhkan mereka dari perilaku menyimpang.\nSementara itu, masyarakat juga mendorong tersedianya akses pelaporan yang cepat dan mudah terkait penyalahgunaan narkoba. Edukasi kepada orang tua mengenai risiko anak di bawah umur mengendarai kendaraan bermotor turut menjadi perhatian dalam dialog tersebut.\nKapolresta Bulungan menegaskan pentingnya keterlibatan masyara",
+   "url": "https://www.instagram.com/p/DhFbF8FkvBg/",
+   "sentAt": "2026-12-18T09:23:39.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b2515cd0e8555ec8c96a76b",
    "service": "instagram",
    "channel": "polrestabulungan",
    "text": "",
    "url": "https://www.instagram.com/stories/polrestabulungan/4054765947159389248",
    "sentAt": "2026-12-18T09:23:06.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b263b137ac9723f3024ee52",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhFbA-TSslv/",
+   "sentAt": "2026-12-18T09:23:01.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
