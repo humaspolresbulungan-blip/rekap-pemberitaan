@@ -1,6 +1,16 @@
 {
- "updatedAt": "2026-12-19T16:11:20.754Z",
+ "updatedAt": "2026-12-20T05:42:13.134Z",
  "posts": [
+  {
+   "id": "6b276999808701fb7940089c",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4056062383054555084",
+   "sentAt": "2026-12-20T04:18:55.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
   {
    "id": "6b26a5adeaf7d53b4bfdfad4",
    "service": "instagram",
