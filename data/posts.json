@@ -1,6 +1,26 @@
 {
- "updatedAt": "2026-12-22T08:24:54.647Z",
+ "updatedAt": "2026-12-22T09:14:30.531Z",
  "posts": [
+  {
+   "id": "6b2a3eecddb43ac0322a40de",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4057600527679867439",
+   "sentAt": "2026-12-22T07:14:56.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2a3eecddb43ac0322a40da",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4057600385929010468",
+   "sentAt": "2026-12-22T07:14:39.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
   {
    "id": "6b2a2fb0c4f25921937b07c0",
    "service": "instagram",
@@ -22,12 +42,32 @@
    "notificationStatus": null
   },
   {
+   "id": "6b2a3eecddb43ac0322a40e1",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4057600064452497887",
+   "sentAt": "2026-12-22T07:14:01.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b2a2fb0c4f25921937b07ad",
    "service": "instagram",
    "channel": "polrestabulungan",
    "text": "",
    "url": "https://www.instagram.com/p/DhPfZJAEiOq/",
    "sentAt": "2026-12-22T07:13:37.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2a3eecddb43ac0322a40dc",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4057595868420440356",
+   "sentAt": "2026-12-22T07:05:40.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
@@ -52,12 +92,32 @@
    "notificationStatus": null
   },
   {
+   "id": "6b2a3eecddb43ac0322a40e4",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4057537742488919929",
+   "sentAt": "2026-12-22T05:10:10.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b2a2fb0c4f25921937b07b6",
    "service": "instagram",
    "channel": "polrestabulungan",
    "text": "Natal dan Tahun Baru aman, masyarakat nyaman! 🎄🚓 Polresta Bulungan siagakan 109 personel gabungan dan 13 posko dalam Operasi Lilin Kayan 2026. Naik speedboat? Jangan paksakan jika sudah penuh ya! 🚤\n\n#OperasiLilinKayan2026 #PolrestaBulungan #NataruAman",
    "url": "https://www.instagram.com/reel/DhPRJ0fSCT6/",
    "sentAt": "2026-12-22T05:10:03.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2a3eecddb43ac0322a40e9",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4057536812175346343",
+   "sentAt": "2026-12-22T05:08:20.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
@@ -72,12 +132,32 @@
    "notificationStatus": null
   },
   {
+   "id": "6b2a3eecddb43ac0322a40e0",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4057535850169996624",
+   "sentAt": "2026-12-22T05:06:26.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b2a2fb0c4f25921937b07b0",
    "service": "instagram",
    "channel": "polrestabulungan",
    "text": "",
    "url": "https://www.instagram.com/p/DhPQ0bfSalM/",
    "sentAt": "2026-12-22T05:06:20.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2a3eecddb43ac0322a40db",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4057535705843922168",
+   "sentAt": "2026-12-22T05:06:07.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
@@ -92,6 +172,16 @@
    "notificationStatus": null
   },
   {
+   "id": "6b2a3eecddb43ac0322a40dd",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4057535259804867083",
+   "sentAt": "2026-12-22T05:05:15.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b2a2fb0c4f25921937b07b3",
    "service": "instagram",
    "channel": "polrestabulungan",
@@ -102,12 +192,32 @@
    "notificationStatus": null
   },
   {
+   "id": "6b2a3eecddb43ac0322a40e3",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4057535200597924003",
+   "sentAt": "2026-12-22T05:05:08.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b2a2fb0c4f25921937b07c2",
    "service": "instagram",
    "channel": "polrestabulungan",
    "text": "Dalam paparan pada Rilis Akhir Tahun 2026, Kapolri Jenderal Polisi Dr. (H.C.) Suyudi Ario Seto, S.I.K., S.H., M.Si. menyampaikan bahwa tahun 2026 menjadi momentum dengan harapan dan tuntutan publik yang semakin tinggi terhadap institusi Polri. Masyarakat kini tidak hanya mengharapkan kehadiran polisi, tetapi juga mempertanyakan seberapa cepat, adil, dan bersih pelayanan serta pelaksanaan tugas yang diberikan.\n\nKapolri menegaskan bahwa harapan tersebut merupakan hal yang wajar dan menjadi tanggung jawab Polri untuk menjawabnya melalui kerja nyata. Karena itu, setiap personel dituntut untuk terus meningkatkan profesionalisme, integritas, dan kualitas pelayanan agar kehadiran Polri benar-benar dirasakan manfaatnya oleh masyarakat. \n\n#PolisiBersamaMasyarakat\n#RilisAkhirTahun2026\nEvaluasi Capaian Kinerja Polisi Bersama Masyarakat",
    "url": "https://www.instagram.com/reel/DhPQqEXypKt/",
    "sentAt": "2026-12-22T05:05:04.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2a3eecddb43ac0322a40ea",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4057535158386676150",
+   "sentAt": "2026-12-22T05:05:02.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
@@ -132,12 +242,32 @@
    "notificationStatus": null
   },
   {
+   "id": "6b2a3eecddb43ac0322a40e2",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4057534638494197092",
+   "sentAt": "2026-12-22T05:04:00.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b2a2fb0c4f25921937b07b8",
    "service": "instagram",
    "channel": "polrestabulungan",
    "text": "Dalam paparan pada Rilis Akhir Tahun 2026, Kapolri Jenderal Polisi Dr. (H.C.) Suyudi Ario Seto, S.I.K., S.H., M.Si. menyampaikan bahwa tahun 2026 menjadi momentum dengan harapan dan tuntutan publik yang semakin tinggi terhadap institusi Polri.\n\nHarapan akan pelayanan yang cepat, adil, dan bersih menuntut keberanian untuk mendengar catatan kritis mulai dari kesesuaian prosedur hingga kinerja penyelidikan dan penyidikan yang disorot lewat Komnas HAM dan Kompolnas.\n\n#PolisiBersamaMasyarakat\n#RilisAkhirTahun2026 Evaluasi Capaian Kinerja Polisi Bersama Masyarakat",
    "url": "https://www.instagram.com/reel/DhPQhrdyO6C/",
    "sentAt": "2026-12-22T05:03:56.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2a3eecddb43ac0322a40e7",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4057534558710050481",
+   "sentAt": "2026-12-22T05:03:51.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
@@ -162,12 +292,32 @@
    "notificationStatus": null
   },
   {
+   "id": "6b2a3eecddb43ac0322a40e6",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4057533988980969479",
+   "sentAt": "2026-12-22T05:02:42.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b2a2fb0c4f25921937b07bc",
    "service": "instagram",
    "channel": "polrestabulungan",
    "text": "PESAN DAN SEMANGAT KAPOLRI UNTUK SELURUH ANGGOTA POLRI DI MANA PUN BERTUGAS.\n\nDi setiap penugasan, di mana pun berada, dan dalam kondisi apa pun, tetaplah hadir dengan dedikasi, integritas, dan hati nurani.\n\nJadikan setiap amanah sebagai bentuk pengabdian kepada bangsa dan negara. Teruslah bekerja dengan tulus, profesional, humanis, serta senantiasa mengutamakan kepentingan masyarakat.\n\nIngat, kepercayaan masyarakat bukan sekadar untuk diraih, tetapi harus dijaga melalui setiap tindakan dan pengabdian.\n\n#PolisiBersamaMasyarakat\n#RilisAkhirTahun2026 Evaluasi Capaian Kinerja Polisi Bersama Masyarakat",
    "url": "https://www.instagram.com/reel/DhPQUfyy08F/",
    "sentAt": "2026-12-22T05:02:29.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2a3eecddb43ac0322a40eb",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4057533349970573022",
+   "sentAt": "2026-12-22T05:01:28.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
@@ -182,6 +332,16 @@
    "notificationStatus": null
   },
   {
+   "id": "6b2a3eecddb43ac0322a40df",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4057530881169636284",
+   "sentAt": "2026-12-22T04:56:33.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b2a2fb0c4f25921937b07b1",
    "service": "instagram",
    "channel": "polrestabulungan",
@@ -192,12 +352,32 @@
    "notificationStatus": null
   },
   {
+   "id": "6b2a3eecddb43ac0322a40e5",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4057530710109025415",
+   "sentAt": "2026-12-22T04:56:12.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b2a2fb0c4f25921937b07bf",
    "service": "instagram",
    "channel": "polrestabulungan",
    "text": "",
    "url": "https://www.instagram.com/p/DhPPpotS1Km/",
    "sentAt": "2026-12-22T04:56:07.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2a3eecddb43ac0322a40e8",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4057530580589064756",
+   "sentAt": "2026-12-22T04:55:57.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
