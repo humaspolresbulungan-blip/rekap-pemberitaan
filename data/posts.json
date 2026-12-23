@@ -1,6 +1,16 @@
 {
- "updatedAt": "2026-12-23T08:34:51.979Z",
+ "updatedAt": "2026-12-23T10:19:15.058Z",
  "posts": [
+  {
+   "id": "6b2b9867de90049afe1e101f",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4058313413138220626",
+   "sentAt": "2026-12-23T06:51:18.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
   {
    "id": "6b2b813a729eeb2afd1abb44",
    "service": "instagram",
@@ -8,6 +18,16 @@
    "text": "Kepala Korps Lalu Lintas Polri, Irjen Pol. Aries Syahbudin, menggelar rapat koordinasi penguatan kesiapan Operasi Kepolisian Terpusat Lilin 2026. Dalam rapat tersebut, Polri memutuskan empat tahap relaksasi pembatasan operasional angkutan sumbu tiga.\n\nPolri Menggelar #OpsLilin2026 Siap Siaga Menjaga Kamtibmas",
    "url": "https://www.instagram.com/reel/DhSBkOrzdvP/",
    "sentAt": "2026-12-23T06:51:13.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2b9867de90049afe1e1022",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4058313114881335729",
+   "sentAt": "2026-12-23T06:50:42.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
@@ -22,12 +42,32 @@
    "notificationStatus": null
   },
   {
+   "id": "6b2b9867de90049afe1e1020",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4058313048124560123",
+   "sentAt": "2026-12-23T06:50:34.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b2b813a729eeb2afd1abb41",
    "service": "instagram",
    "channel": "polrestabulungan",
    "text": "Kepolisian Negara Republik Indonesia bersama para pemangku kepentingan menggelar apel gelar pasukan Operasi Kepolisian Terpusat dengan sandi Lilin 2026. Sebanyak 145.841 personel gabungan disiagakan untuk memastikan keamanan perayaan Natal 2026 dan Tahun Baru 2027. \n\nPolri Menggelar #OpsLilin2026 Siap Siaga Menjaga Kamtibmas",
    "url": "https://www.instagram.com/reel/DhSBdDxzFm1/",
    "sentAt": "2026-12-23T06:50:28.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2b9867de90049afe1e1021",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4058281856478464874",
+   "sentAt": "2026-12-23T05:48:36.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
@@ -42,6 +82,16 @@
    "notificationStatus": null
   },
   {
+   "id": "6b2b9867de90049afe1e1024",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4058281399341218194",
+   "sentAt": "2026-12-23T05:47:42.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b2b813a729eeb2afd1abb49",
    "service": "instagram",
    "channel": "polrestabulungan",
@@ -52,12 +102,32 @@
    "notificationStatus": null
   },
   {
+   "id": "6b2b9867de90049afe1e1025",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4058280921383414192",
+   "sentAt": "2026-12-23T05:46:44.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b2b813a729eeb2afd1abb43",
    "service": "instagram",
    "channel": "polrestabulungan",
    "text": "",
    "url": "https://www.instagram.com/p/DhR6OsRzwm8/",
    "sentAt": "2026-12-23T05:46:40.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2b9867de90049afe1e1023",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4058280692198307097",
+   "sentAt": "2026-12-23T05:46:17.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
