@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T07:22:40.236Z",
+ "updatedAt": "2026-12-24T08:28:54.489Z",
  "posts": [
   {
    "id": "6b2cc0e33d67252634de1c2b",
@@ -8,6 +8,16 @@
    "text": "",
    "url": "https://www.instagram.com/stories/polrestabulungan/4058992658927482487",
    "sentAt": "2026-12-24T05:20:51.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2cd2c77c5f1b44cb74dae5",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhUcECiSK7y/",
+   "sentAt": "2026-12-24T05:20:46.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
@@ -22,12 +32,42 @@
    "notificationStatus": null
   },
   {
+   "id": "6b2cd2c77c5f1b44cb74dae7",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhUcCDxysAM/",
+   "sentAt": "2026-12-24T05:20:31.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
    "id": "6b2cc0e33d67252634de1c2a",
    "service": "instagram",
    "channel": "polrestabulungan",
    "text": "",
    "url": "https://www.instagram.com/stories/polrestabulungan/4058958880569823860",
    "sentAt": "2026-12-24T04:13:43.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2cd2c77c5f1b44cb74dae8",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhUUYGvyECH/",
+   "sentAt": "2026-12-24T04:13:37.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2cd2c77c5f1b44cb74dae6",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "87 TERSANGKA! BARESKRIM DAN POLDA METRO JAYA GEMPUR JARINGAN JUDI ONLINE!\n\nSepanjang Oktober–Desember 2026, sebanyak 6 kasus diungkap dengan total 87 tersangka.\n\nTak hanya menangkap pelaku, aparat juga memblokir 152 rekening dan 29 situs judi online!\n\nDari jaringan domestik hingga lintas negara, penindakan terus dilakukan untuk memutus aliran dana dan jaringan perjudian ilegal.\n\nJudi online bukan sekadar permainan! Ada risiko hukum dan kerugian nyata bagi masyarakat.\n\n#JudiOnline #BerantasJudol #BareskrimPolri #PoldaMetroJaya #Polisi",
+   "url": "https://www.instagram.com/reel/DhSlQP9zoxM/",
+   "sentAt": "2026-12-23T12:07:32.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
