@@ -1,6 +1,366 @@
 {
- "updatedAt": "2026-12-24T17:34:14.149Z",
+ "updatedAt": "2026-12-25T08:43:47.130Z",
  "posts": [
+  {
+   "id": "6b2e26afbc00858c7956b2f8",
+   "service": "youtube",
+   "channel": "Polresta Bulungan Solid",
+   "text": "",
+   "url": "https://www.youtube.com/watch?v=aruqk0bSqKk",
+   "sentAt": "2026-12-25T08:16:49.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e25d21adb73a734bea992",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4059753806413010562",
+   "sentAt": "2026-12-25T06:33:06.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e76",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/reel/DhXI3olSWcL/",
+   "sentAt": "2026-12-25T06:32:54.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e25d21adb73a734bea991",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4059752368857321901",
+   "sentAt": "2026-12-25T06:30:13.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e80",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhXIxPVEhMH/",
+   "sentAt": "2026-12-25T06:29:52.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e25d21adb73a734bea994",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4059751826927945667",
+   "sentAt": "2026-12-25T06:29:11.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e73",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhXIrUPyI1b/",
+   "sentAt": "2026-12-25T06:29:06.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e25d21adb73a734bea996",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4059751768778323450",
+   "sentAt": "2026-12-25T06:29:04.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e75",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhXIqaNyDRd/",
+   "sentAt": "2026-12-25T06:28:59.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e25d21adb73a734bea997",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4059751638637283664",
+   "sentAt": "2026-12-25T06:28:48.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e78",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhXIoWaSBdk/",
+   "sentAt": "2026-12-25T06:28:43.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e25d21adb73a734bea993",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4059751359481342883",
+   "sentAt": "2026-12-25T06:28:15.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e77",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhXIkaPSshs/",
+   "sentAt": "2026-12-25T06:28:10.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e25d21adb73a734bea999",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4059751044363109181",
+   "sentAt": "2026-12-25T06:27:37.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e83",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhXIfwSyKAw/",
+   "sentAt": "2026-12-25T06:27:31.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e7e",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Pada Ibadah malam Natal, 24 Desember 2026, Polri memberikan pelayanan pengamanan Malam Natal 2026 di berbagai tempat, salah satunya Gereja Protestan di Indonesia bagian Barat (GPIB) Immanuel, Jakarta. Tim Divisi Humas Polri berkesempatan berdialog dengan sejumlah jemaat yang menjalankan ibadah malam Natal. Ibadah berlangsung kondusif, sebagaimana pelayanan pengamanan seluruh rangkaian hari Natal 2026 hingga tahun baru 2027 diharapkan dapat terus berjalan optimal sehingga umat dapat beribadah dengan tenang dan nyaman.\n\n#OperasiLilin26 Komitmen Polri Berikan Rasa Nyaman Berlibur Bersama Keluarga",
+   "url": "https://www.instagram.com/reel/DhXDEHMS8Ic/",
+   "sentAt": "2026-12-25T05:59:22.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e7c",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Natal adalah tentang kasih, ketulusan, dan persaudaraan. ❤️\n\nDi tengah keberagaman, Polri hadir dengan sepenuh hati untuk memastikan saudara-saudara kita umat Kristiani dapat merayakan Natal dengan aman, nyaman, dan penuh sukacita.\n\nBagi Polri, menjaga bukan sekadar menjalankan tugas, tetapi juga wujud pengabdian dan kepedulian. Setiap langkah pengamanan adalah bentuk komitmen untuk melindungi, melayani, serta menghadirkan rasa aman bagi seluruh masyarakat.\n\nKarena perbedaan bukanlah sekat yang memisahkan, melainkan anugerah yang mengajarkan kita untuk saling menghormati, mengasihi, dan menguatkan.\n\nPolisi Bersama Masyarakat, merawat toleransi, menjaga persaudaraan, dan menghadirkan kedamaian untuk Indonesia.\n\nSelamat Natal 2026. Semoga damai dan kasih Natal senantiasa menyertai kita semua. 🕊️\n\n#OperasiLilin26 Komitmen Polri Berikan Rasa Nyaman Berlibur Bersama Keluarga",
+   "url": "https://www.instagram.com/reel/DhXDFydSdEe/",
+   "sentAt": "2026-12-25T05:54:13.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e84",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/reel/DhXB8DPSABy/",
+   "sentAt": "2026-12-25T05:38:54.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e7b",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "SELAMAT HARI NATAL 2026\n\nKepala Kepolisian Negara Republik Indonesia, Jenderal Pol. Dr. (H.C.) Suyudi Ario Seto, S.I.K., S.H., M.Si. beserta staf dan jajaran mengucapkan Selamat Hari Natal 2026 kepada seluruh umat Kristiani yang merayakan.\n\nSemoga kasih dan damai Natal senantiasa membawa kebahagiaan bagi setiap keluarga, mempererat persaudaraan, serta memperkuat semangat persatuan di tengah keberagaman.\n\nMari terus menjaga toleransi, merawat kerukunan, dan bersama mewujudkan Indonesia yang aman, damai, serta penuh kasih.\n\nSelamat Natal, damai bagi kita semua.\n\n#PolisiBersamaMasyarakat\n#OperasiLilin26 Komitmen Polri Berikan Rasa Nyaman Berlibur Bersama Keluarga",
+   "url": "https://www.instagram.com/p/DhXCzpMSwx9/",
+   "sentAt": "2026-12-25T05:37:55.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e79",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Untuk sobat Polri yang sedang atau akan berlibur di akhir tahun, berkendara bukan cuma soal sampai tujuan, tetapi juga tentang bagaimana kita menghargai keselamatan dan kenyamanan sesama pengguna jalan. Mulai dari tidak menggunakan lampu jauh berlebihan, tidak parkir sembarangan, bersabar saat lampu lalu lintas masih kuning, hingga mendahulukan kendaraan yang berjalan lurus saat hendak putar balik. Jangan lupa, gunakan lajur sesuai kecepatan, nyalakan lampu sein sebelum berbelok, dan selalu perhatikan kondisi sekitar. Hal sederhana yang kita lakukan di jalan bisa mencegah risiko kecelakaan dan membuat perjalanan lebih aman serta nyaman.\n\n#PolisiBersamaMasyarakat\n#OperasiLilin26 Komitmen Polri Berikan Rasa Nyaman Berlibur Bersama Keluarga",
+   "url": "https://www.instagram.com/p/DhXCozaEm6V/",
+   "sentAt": "2026-12-25T05:36:17.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e25d21adb73a734bea99d",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4059724879347027531",
+   "sentAt": "2026-12-25T05:35:39.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e7f",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Lagi liburan di tempat wisata? Tenang, personel Polri hadir untuk menjaga keamanan dan kenyamanan selama libur Nataru 2026/2027. Tetap patuhi aturan, jaga ketertiban, dan nikmati liburan dengan aman dan nyaman!\n\n#PolisiBersamaMasyarakat\n#OperasiLilin26 Komitmen Polri Berikan Rasa Nyaman Berlibur Bersama Keluarga",
+   "url": "https://www.instagram.com/p/DhXCjKYyNN_/",
+   "sentAt": "2026-12-25T05:35:34.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e25d21adb73a734bea99e",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4059723960274316207",
+   "sentAt": "2026-12-25T05:33:50.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e87",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Liburan Natal 2026 dan Tahun Baru 2027 menjadi momen istimewa untuk berkumpul dan menikmati perjalanan bersama keluarga serta orang-orang terkasih. \n\nIngat, keselamatan adalah yang utama. Jadilah pelopor keselamatan berlalu lintas agar bisa tiba di tujuan dengan selamat dan merayakan kebersamaan dengan penuh sukacita.\n\n#OperasiLilin26 Komitmen Polri Berikan Rasa Nyaman Berlibur Bersama Keluarga",
+   "url": "https://www.instagram.com/p/DhXCVhOyJYt/",
+   "sentAt": "2026-12-25T05:33:46.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e25d21adb73a734bea998",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4059723696385511423",
+   "sentAt": "2026-12-25T05:33:18.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e82",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Untuk menjaga keamanan dan kenyamanan masyarakat, Polri mengimbau agar tidak ragu menghubungi Call Center Polri 110 apabila melihat atau mengalami gangguan keamanan maupun situasi darurat. Layanan ini menjadi salah satu bentuk kehadiran Polri untuk memberikan bantuan dan respons kepada masyarakat. Ingat, keamanan adalah tanggung jawab bersama. Ada gangguan atau keadaan darurat? Segera hubungi 110!\n\n#PolisiBersamaMasyarakat\n#OperasiLilin26 Komitmen Polri Berikan Rasa Nyaman Berlibur Bersama Keluarga",
+   "url": "https://www.instagram.com/p/DhXCRgfSNFJ/",
+   "sentAt": "2026-12-25T05:33:13.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e25d21adb73a734bea995",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4059723543419181382",
+   "sentAt": "2026-12-25T05:33:00.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e7a",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Libur Nataru 2026-2027 makin seru kalau perjalanan tetap aman, jadi selalu patuhi aturan lalu lintas, pastikan kendaraan laik jalan, dan jangan lupa istirahat saat lelah agar selamat sampai tujuan bersama keluarga!\n\n#OperasiLilin26 Komitmen Polri Berikan Rasa Nyaman Berlibur Bersama Keluarga",
+   "url": "https://www.instagram.com/p/DhXCPqpyC7Y/",
+   "sentAt": "2026-12-25T05:32:56.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e25d21adb73a734bea99b",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4059723315685128179",
+   "sentAt": "2026-12-25T05:32:33.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e86",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Setiap perjalanan memiliki tujuan dan cerita. Untuk memastikan masyarakat dapat merayakan Natal dan Tahun Baru dengan aman, Polri melalui Operasi Lilin 2026 meningkatkan pengamanan di terminal, stasiun, pelabuhan, dan bandara. Bersama seluruh unsur terkait, Polri siap menjaga keamanan dan memberikan pelayanan terbaik bagi masyarakat.\n\n#PolisiBersamaMasyarakat\n#OperasiLilin26 Komitmen Polri Berikan Rasa Nyaman Berlibur Bersama Keluarga",
+   "url": "https://www.instagram.com/p/DhXCLqZy8Ok/",
+   "sentAt": "2026-12-25T05:32:28.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e25d21adb73a734bea99c",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4059723232998678482",
+   "sentAt": "2026-12-25T05:32:22.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e81",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Pengamanan Natal 2026 dan Tahun Baru 2027 membutuhkan kesiapsiagaan serta kerja sama seluruh elemen. Melalui Operasi Lilin 2026, Polri bersama TNI dan berbagai instansi terkait memperkuat sinergi dalam menjaga keamanan, ketertiban, dan kelancaran aktivitas masyarakat selama perayaan Nataru. Siap siaga menjaga, demi masyarakat yang aman dan nyaman.\n\n#PolisiBersamaMasyarakat\n#OperasiLilin26 Komitmen Polri Berikan Rasa Nyaman Berlibur Bersama Keluarga",
+   "url": "https://www.instagram.com/p/DhXCKZ0y-DJ/",
+   "sentAt": "2026-12-25T05:32:16.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e25d21adb73a734bea99f",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4059723098839613566",
+   "sentAt": "2026-12-25T05:32:07.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e7d",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "Polri hadir bukan sekadar menjaga keamanan, tetapi juga memberikan pelayanan terbaik, menghadirkan ketenangan, dan memastikan masyarakat merasa aman serta terlindungi.\n\nMelalui Operasi Lilin 2026, Polri berkomitmen mengawal perayaan Natal 2026 dan Tahun Baru 2027 dengan penuh dedikasi dan humanis.\n\n#OperasiLilin26 Komitmen Polri Berikan Rasa Nyaman Berlibur Bersama Keluarga",
+   "url": "https://www.instagram.com/p/DhXCHY1SF-2/",
+   "sentAt": "2026-12-25T05:32:02.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e25d21adb73a734bea99a",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/stories/polrestabulungan/4059722226684501671",
+   "sentAt": "2026-12-25T05:30:21.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e85",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "145.841 personel gabungan dikerahkan untuk memastikan perayaan Natal 2026 dan Tahun Baru 2027 berlangsung aman, nyaman, dan kondusif.\n\nPolri bersama seluruh pemangku kepentingan hadir memberikan pengamanan dan pelayanan terbaik bagi masyarakat.\n\nPolisi Bersama Masyarakat, Melindungi, Mengayomi, dan Melayani.\n\n#OperasiLilin26 Komitmen Polri Berikan Rasa Nyaman Berlibur Bersama Keluarga",
+   "url": "https://www.instagram.com/p/DhXB7h-SWod/",
+   "sentAt": "2026-12-25T05:30:16.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
   {
    "id": "6b2d55127a9598b9dc4226cc",
    "service": "instagram",
@@ -8,6 +368,16 @@
    "text": "",
    "url": "https://www.instagram.com/stories/polrestabulungan/4059234878481947973",
    "sentAt": "2026-12-24T13:22:05.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2e2466dceb4aaf8b388e74",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/reel/DhVTBJBSP31/",
+   "sentAt": "2026-12-24T13:21:53.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
