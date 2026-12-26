@@ -1,6 +1,16 @@
 {
- "updatedAt": "2026-12-25T14:27:14.044Z",
+ "updatedAt": "2026-12-26T08:39:12.211Z",
  "posts": [
+  {
+   "id": "6b2f7600cc22b6a598ea29e6",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/reel/DhZ4EUIyh0b/",
+   "sentAt": "2026-12-26T08:02:11.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
   {
    "id": "6b2e6c278f55a09f6f7aca9d",
    "service": "instagram",
@@ -8,6 +18,16 @@
    "text": "",
    "url": "https://www.instagram.com/stories/polrestabulungan/4059842435369951890",
    "sentAt": "2026-12-25T09:29:12.000Z",
+   "schedulingType": "automatic",
+   "notificationStatus": null
+  },
+  {
+   "id": "6b2f7600cc22b6a598ea29e5",
+   "service": "instagram",
+   "channel": "polrestabulungan",
+   "text": "",
+   "url": "https://www.instagram.com/p/DhXdR09ydOE/",
+   "sentAt": "2026-12-25T09:29:08.000Z",
    "schedulingType": "automatic",
    "notificationStatus": null
   },
